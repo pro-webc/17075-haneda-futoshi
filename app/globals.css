@@ -1,1 +1,160 @@
 @import "tailwindcss";
+
+@theme {
+  /* Primary scale (ocean teal H=200) */
+  --color-primary-50: oklch(0.97 0.02 200);
+  --color-primary-100: oklch(0.93 0.04 200);
+  --color-primary-200: oklch(0.87 0.07 200);
+  --color-primary-300: oklch(0.77 0.10 200);
+  --color-primary-400: oklch(0.67 0.12 200);
+  --color-primary-500: oklch(0.57 0.12 200);
+  --color-primary-600: oklch(0.48 0.11 200);
+  --color-primary-700: oklch(0.40 0.09 200);
+  --color-primary-800: oklch(0.33 0.07 200);
+  --color-primary-900: oklch(0.26 0.05 200);
+  --color-primary-950: oklch(0.18 0.03 200);
+
+  /* Neutral scale (warm sandstone H=65) */
+  --color-neutral-50: oklch(0.98 0.008 65);
+  --color-neutral-100: oklch(0.94 0.01 65);
+  --color-neutral-200: oklch(0.89 0.012 65);
+  --color-neutral-300: oklch(0.81 0.015 65);
+  --color-neutral-400: oklch(0.69 0.015 65);
+  --color-neutral-500: oklch(0.58 0.015 65);
+  --color-neutral-600: oklch(0.50 0.012 65);
+  --color-neutral-700: oklch(0.43 0.01 65);
+  --color-neutral-800: oklch(0.35 0.008 65);
+  --color-neutral-900: oklch(0.22 0.008 65);
+  --color-neutral-950: oklch(0.15 0.006 65);
+
+  /* State colors */
+  --color-success: oklch(0.55 0.17 145);
+  --color-warning: oklch(0.72 0.16 75);
+  --color-danger: oklch(0.58 0.22 25);
+  --color-info: oklch(0.60 0.15 240);
+
+  /* Font families (resolved at runtime via next/font CSS vars) */
+  --font-sans: var(--font-figtree), var(--font-noto-sans-jp), system-ui, sans-serif;
+  --font-display: var(--font-outfit), var(--font-noto-sans-jp), system-ui, sans-serif;
+
+  /* Fluid type scale */
+  --text-xs: clamp(0.75rem, 0.71rem + 0.18vw, 0.83rem);
+  --text-sm: clamp(0.875rem, 0.83rem + 0.22vw, 0.96rem);
+  --text-base: clamp(1rem, 0.94rem + 0.27vw, 1.13rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.36vw, 1.31rem);
+  --text-xl: clamp(1.375rem, 1.25rem + 0.63vw, 1.75rem);
+  --text-2xl: clamp(1.75rem, 1.5rem + 1.25vw, 2.5rem);
+  --text-3xl: clamp(2.25rem, 1.8rem + 2.25vw, 3.75rem);
+  --text-4xl: clamp(3rem, 2.2rem + 4vw, 5.5rem);
+}
+
+:root {
+  /* Spacing rhythm */
+  --space-section-sm: clamp(3rem, 6vw, 5rem);
+  --space-section: clamp(5rem, 10vw, 10rem);
+  --space-section-lg: clamp(8rem, 14vw, 14rem);
+  --space-inline: clamp(1rem, 3vw, 2rem);
+  --space-gutter: clamp(1.5rem, 4vw, 3rem);
+
+  /* Container widths */
+  --container-narrow: 42rem;
+  --container-content: 56rem;
+  --container-wide: 72rem;
+
+  /* Motion tokens */
+  --duration-instant: 80ms;
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+  --duration-slow: 400ms;
+  --duration-slower: 600ms;
+  --duration-hero: 900ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.83, 0, 0.17, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-neutral-50);
+  color: var(--color-neutral-900);
+  line-height: 1.75;
+}
+
+/* Japanese typography optimization */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  text-wrap: balance;
+  word-break: auto-phrase;
+  line-break: strict;
+}
+
+p, li, dd {
+  font-family: var(--font-sans);
+  text-wrap: pretty;
+  word-break: auto-phrase;
+  line-break: strict;
+}
+
+/* Scroll reveal */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(12px) scale(0.97);
+  transition-property: opacity, transform;
+  transition-duration: 400ms;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Hero entry orchestration */
+@keyframes hero-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.hero-bg-animate {
+  animation: hero-fade-in 900ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-title-animate {
+  animation: hero-fade-up 600ms cubic-bezier(0.16, 1, 0.3, 1) 150ms both;
+}
+
+.hero-sub-animate {
+  animation: hero-fade-up 600ms cubic-bezier(0.16, 1, 0.3, 1) 300ms both;
+}
+
+.hero-cta-animate {
+  animation: hero-fade-up 400ms cubic-bezier(0.16, 1, 0.3, 1) 500ms both;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
