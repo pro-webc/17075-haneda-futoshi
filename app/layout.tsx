@@ -3,6 +3,7 @@ import { Outfit, Figtree, Noto_Sans_JP } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Script from "next/script";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -39,6 +40,10 @@ export default function RootLayout({
       className={`${outfit.variable} ${figtree.variable} ${notoSansJP.variable}`}
     >
       <body>
+        <Script
+          src="/scripts/ga4-cta-tracking.js"
+          strategy="afterInteractive"
+        />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-primary-600 focus:px-4 focus:py-2 focus:text-white"

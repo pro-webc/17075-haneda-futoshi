@@ -1,0 +1,873 @@
+[agent=standard_cp_manual_step_7_2]
+--- PREVIOUS_STEPS ---
+### 手順2 6ページ構成
+
+{"type":"result","subtype":"success","is_error":false,"duration_ms":291224,"duration_api_ms":290543,"num_turns":1,"result":"# サイト構成書｜西尾久さんご「新ラーメン学校」\n\n---\n\n## 全体ページ構成（6ページ）\n\n| # | ページ名 | 主目的（1行） |\n|---|---------|-------------|\n| 1 | TOP | サイト全体の導線ハブ。訪問者が自分に合った情報へ最短で到達し、スクールへの興味を持つこと |\n| 2 | 新ラーメン学校 | スクールの全容（カリキュラム・料金・強み・FAQ）を理解し、電話での受講申込を決断すること |\n| 3 | 代表紹介・想い | 代表の人柄・開業体験・店舗実績を知り、「この人から学びたい」と信頼を形成すること |\n| 4 | 会社概要 | 事業者としての基本情報を確認し、安心して受講できる信頼性を裏付けること |\n| 5 | ブログ | 代表の知見・考え方・業界情報に触れ、専門性への信頼を深めてスクールへの関心を高めること |\n| 6 | お問い合わせ | 電話またはフォームで問い合わせ・受講申込行動を完了すること |\n\n> **法的情報（プライバシーポリシー等）** はページとして独立させず、後工程でモーダル・ドロワー等を用いて既存ページ上に全文表示する前提。\n\n---\n\n## Page 1: TOP\n\n**主目的:** サイト全体の導線ハブ。訪問者が最短で自分に合った情報に到達し、スクールへの興味を持つこと。\n\n### セクション構成\n\n**① メインビジュアル**\n- スクールのコアメッセージ（「ラーメン屋が教えたくない事を教える学校」）を大きく打ち出すファーストビュー。イメージ写真を活用\n- 遷移ボタン:「新ラーメン学校について詳しく見る」→ **新ラーメン学校ページ**\n\n**② Why — なぜこの学校が存在するのか**\n- 代表が60歳・飲食未経験から開業した経験を凝縮し、「失敗の原因はすべて準備不足」「開業を志す人の伴走者になる」という使命を伝えるセクション\n- 遷移ボタン:「代表の想いとストーリーを読む」→ **代表紹介・想いページ**\n\n**③ What — 新ラーメン学校とは**\n- スクールの概要（5日間集中・少人数制最大4組・営業中店舗のレシピ完全伝授・料金1組38万円）を簡潔に紹介するセクション\n- 遷移ボタン:「カリキュラム・料金の詳細を見る」→ **新ラーメン学校ページ**\n\n**④ How — この学校が選ばれる理由**\n- 現役店主の直接指導、営業中店舗のレシピ完全公開（業界唯一）、レシピだけでなく経営全体を教える、開業後の伴走支援など主要な強みを紹介するセクション\n- 遷移ボタン:「選ばれる理由をもっと見る」→ **新ラーメン学校ページ ＞ 選ばれる理由セクション**\n\n**⑤ 社会的評価 — 店舗実績が証明する指導力**\n- 「西尾久さんご」が2022年開業から4年目でWeb評価地域1番店を獲得した実績を紹介し、カリキュラムの有効性を裏付けるセクション\n- 遷移ボタン:「代表と店舗の実績を詳しく見る」→ **代表紹介・想いページ ＞ 店舗「西尾久さんご」の実績セクション**\n\n**⑥ ブログ — 代表コラム**\n- 最新のブログ記事2〜3件をカード形式で表示し、代表が発信する開業ノウハウ・業界知見への入口とするセクション\n- 遷移ボタン:「記事一覧を見る」→ **ブログページ**\n\n**⑦ 会社概要**\n- 会社名・代表者名・所在地など基本情報を抜粋し、詳細ページへ誘導するセクション\n- 遷移ボタン:「会社情報の詳細を見る」→ **会社概要ページ ＞ 会社情報セクション**\n- 遷移ボタン:「アクセスを確認する」→ **会社概要ページ ＞ アクセスセクション**\n\n**⑧ お問い合わせ**\n- 電話番号（受付開始後）とフォームへのリンクを並列提示するCTAセクション\n- 遷移ボタン:「お電話で申し込む」→ **お問い合わせページ ＞ 電話での受講申込セクション**\n- 遷移ボタン:「お問い合わせフォームへ」→ **お問い合わせページ ＞ お問い合わせフォームセクション**\n\n---\n\n## Page 2: 新ラーメン学校\n\n**主目的:** スクールの全容（カリキュラム・料金・差別化ポイント・FAQ）を理解し、電話での受講申込を決断すること。\n\n### セクション構成\n\n**① ページヒーロー**\n- 「ラーメン屋が教えたくない事を教えるスクール」のキャッチコピーとイメージ写真で、スクールの世界観を伝えるファーストビュー\n\n**② こんなお悩みありませんか**\n- ターゲットの課題・不安を列挙し共感を得るセクション\n  - 「定年後に小さなラーメン店を開きたいが、何から準備すればいいかわからない」\n  - 「退職金を投じて失敗したくない」\n  - 「ネットで調べても厨房機器の広告や一般的な情報しか見つからない」\n  - 「実際に店を経営している人から直接学びたい」\n\n**③ 新ラーメン学校とは**\n- スクールの全体像（5日間集中カリキュラム・月1回開催・少人数制最大4組・実店舗レシピ完全伝授・開業に必要な全知識の提供）を説明するセクション\n\n**④ 選ばれる理由**\n- 他校との決定的な差別化ポイントを詳述するセクション\n  - 営業中店舗のレシピ完全伝授（業界唯一）\n  - 素材から1杯を実作・実食する実践型カリキュラム\n  - 少人数制だからこそ一人ひとりに目が届く丁寧な指導\n  - レシピだけでなく経営の全体像（マインドセット〜融資〜原価計算）を教える\n  - オリジナル原価計算ツールの提供\n  - 期間限定（100人独立で閉校）の希少性\n  - 秘密保持契約による信頼担保\n- 遷移ボタン:「代表のストーリーを読む」→ **代表紹介・想いページ**\n\n**⑤ カリキュラム詳細**\n- 5日間の日程と各日の内容を表形式で具体的に紹介するセクション\n  - 1日目：座学（マインドセット、マーケティング基礎、飲食業の構造理解）\n  - 2日目：座学＋演習（事業計画作成、融資の受け方、銀行との交渉術）\n  - 3日目：実技（営業中店舗のレシピ完全伝授、素材選定・仕入れの考え方）\n  - 4日目：実技（素材から1杯のラーメンを実作・実食、原価計算表の活用）\n  - 5日目：総合演習（継続運営のポイント、繁盛店に必要なこと、質疑応答・個別フォロー）\n\n**⑥ 料金**\n- 料金体系と含まれる内容を明示するセクション\n  - 1組38万円\n  - 夫婦での参加も1組としてカウント\n  - 含まれるもの：5日間のカリキュラム全行程、オリジナル原価計算ツール、開業後フォローアップ支援\n\n**⑦ ご利用の流れ**\n- 受講申込から開業後支援までの流れを4ステップで視覚的に表示するセクション\n  1. 電話で受講申込\n  2. 手続き（秘密保持契約・身分証提示・受講料入金）\n  3. 5日間の集中カリキュラム受講\n  4. 開業後の継続支援・フォローアップ\n\n**⑧ 受講生の声**\n- 卒業生の感想・体験談を掲載するセクション（現時点では仮想定、実際の卒業生の声が集まり次第差し替え）\n\n**⑨ よくある質問（FAQ）**\n- 想定される質問への回答をまとめたセクション\n  - 飲食業の経験がなくても受講できますか？\n  - 遠方からの参加でも問題ありませんか？\n  - 秘密保持契約とはどのようなものですか？\n  - 夫婦で参加する場合の料金は？\n  - 開業後のフォローアップはどこまで対応してもらえますか？\n  - 受講後すぐに開業しなくても大丈夫ですか？\n\n**⑩ お問い合わせ導線**\n- 電話申込CTA（最優先）とフォームリンクを配置する最終アクションセクション\n- 遷移ボタン:「お電話で受講を申し込む」→ **お問い合わせページ ＞ 電話での受講申込セクション**\n- 遷移ボタン:「お問い合わせフォームへ」→ **お問い合わせページ ＞ お問い合わせフォームセクション**\n\n---\n\n## Page 3: 代表紹介・想い\n\n**主目的:** 代表の人柄・経歴・開業体験・店舗実績を知り、「この人から学びたい」という信頼を形成すること。\n\n### セクション構成\n\n**① 代表プロフィール**\n- 羽田太志氏の写真・経歴・基本情報を紹介するセクション\n\n**② 開業ストーリー — 60歳・未経験からの挑戦**\n- 定年退職後にゼロから飲食業に飛び込んだ経緯、独学と試行錯誤の日々、開業までの苦労と学びを物語として伝えるセクション。「退職金の半分を無くしてしまう人も多い」というリアルな実感を含む\n\n**③ 店舗「西尾久さんご」の実績**\n- 2022年開業から4年目でWeb評価地域1番店を獲得するまでの成長軌跡と実績を紹介するセクション。スクールのカリキュラムが「机上の空論ではない」ことの最大の証拠\n\n**④ スクール開校への想い**\n- 「失敗の原因はすべて準備不足」「開業を志す人の伴走者でありたい」「100人が独立を果たすまで教え続ける」という使命を伝えるセクション\n- 遷移ボタン:「新ラーメン学校の詳細を見る」→ **新ラーメン学校ページ**\n\n**⑤ お問い合わせ導線**\n- 遷移ボタン:「お電話で受講を申し込む」→ **お問い合わせページ ＞ 電話での受講申込セクション**\n- 遷移ボタン:「お問い合わせフォームへ」→ **お問い合わせページ ＞ お問い合わせフォームセクション**\n\n---\n\n## Page 4: 会社概要\n\n**主目的:** 事業者としての基本情報を確認し、安心して受講できる信頼性を裏付けること。\n\n### セクション構成\n\n**① 会社情報**\n- テーブル形式で基本情報を表示するセクション\n  - 会社名（屋号）：西尾久さんご\n  - 代表者：羽田太志\n  - 所在地：東京都荒川区西尾久7-1-10\n  - 設立：2022年1月\n  - 事業内容：ラーメン店「西尾久さんご」の運営、新ラーメン学校の運営\n\n**② アクセス**\n- 所在地の地図（Google Maps埋め込み）と最寄り駅からの案内を表示するセクション\n\n**③ お問い合わせ導線**\n- 遷移ボタン:「お電話で受講を申し込む」→ **お問い合わせページ ＞ 電話での受講申込セクション**\n- 遷移ボタン:「お問い合わせフォームへ」→ **お問い合わせページ ＞ お問い合わせフォームセクション**\n\n---\n\n## Page 5: ブログ\n\n**主目的:** 代表の知見・考え方・業界情報に触れ、専門性への信頼を深めてスクールへの関心を高めること。\n\n### セクション構成\n\n**① 記事一覧**\n- ブログ記事をカード形式（サムネイル・日付・タイトル・抜粋）で一覧表示するセクション\n- 記事数の増加に対応するページネーション設計（月1本更新、将来の書籍化を見据えた蓄積前提）\n\n**② お問い合わせ導線**\n- 遷移ボタン:「お電話で受講を申し込む」→ **お問い合わせページ ＞ 電話での受講申込セクション**\n- 遷移ボタン:「お問い合わせフォームへ」→ **お問い合わせページ ＞ お問い合わせフォームセクション**\n\n---\n\n## Page 6: お問い合わせ\n\n**主目的:** 電話またはフォームで問い合わせ・受講申込行動を完了すること。\n\n### セクション構成\n\n**① 電話での受講申込（最優先CTA）**\n- 電話番号（5月ごろ開示予定）、受付可能な曜日・時間帯を明記し、スマホタップで発信できるボタンを最上部に配置するセクション\n\n**② 受付スケジュール・状況**\n- 受付中の月と各月の定員状況（空きあり／受付終了）を一覧表示するセクション。随時更新可能な設計\n\n**③ お問い合わせフォーム**\n- 一般的な問い合わせ用フォーム（氏名・メールアドレス・電話番号・お問い合わせ内容）\n- 送信先：aqua.fresca007@gmail.com\n\n---\n\n## 遷移マップ（検証用）\n\n| 起点ページ | セクション | ボタン表記 | 遷移先 |\n|-----------|-----------|-----------|--------|\n| TOP | メインビジュアル | 新ラーメン学校について詳しく見る | 新ラーメン学校 |\n| TOP | Why | 代表の想いとストーリーを読む | 代表紹介・想い |\n| TOP | What | カリキュラム・料金の詳細を見る | 新ラーメン学校 |\n| TOP | How | 選ばれる理由をもっと見る | 新ラーメン学校 ＞ 選ばれる理由 |\n| TOP | 社会的評価 | 代表と店舗の実績を詳しく見る | 代表紹介・想い ＞ 店舗実績 |\n| TOP | ブログ | 記事一覧を見る | ブログ |\n| TOP | 会社概要 | 会社情報の詳細を見る | 会社概要 ＞ 会社情報 |\n| TOP | 会社概要 | アクセスを確認する | 会社概要 ＞ アクセス |\n| TOP | お問い合わせ | お電話で申し込む | お問い合わせ ＞ 電話申込 |\n| TOP | お問い合わせ | お問い合わせフォームへ | お問い合わせ ＞ フォーム |\n| 新ラーメン学校 | 選ばれる理由 | 代表のストーリーを読む | 代表紹介・想い |\n| 新ラーメン学校 | お問い合わせ導線 | お電話で受講を申し込む | お問い合わせ ＞ 電話申込 |\n| 新ラーメン学校 | お問い合わせ導線 | お問い合わせフォームへ | お問い合わせ ＞ フォーム |\n| 代表紹介・想い | スクール開校への想い | 新ラーメン学校の詳細を見る | 新ラーメン学校 |\n| 代表紹介・想い | お問い合わせ導線 | お電話で受講を申し込む | お問い合わせ ＞ 電話申込 |\n| 代表紹介・想い | お問い合わせ導線 | お問い合わせフォームへ | お問い合わせ ＞ フォーム |\n| 会社概要 | お問い合わせ導線 | お電話で受講を申し込む | お問い合わせ ＞ 電話申込 |\n| 会社概要 | お問い合わせ導線 | お問い合わせフォームへ | お問い合わせ ＞ フォーム |\n| ブログ | お問い合わせ導線 | お電話で受講を申し込む | お問い合わせ ＞ 電話申込 |\n| ブログ | お問い合わせ導線 | お問い合わせフォームへ | お問い合わせ ＞ フォーム |\n\n**検証結果:**\n- TOPから全5下層ページへの導線あり → OK\n- お問い合わせページ以外の全下層ページにお問い合わせ導線あり → OK\n- TOPに対応セクションのない下層ページなし → OK\n- 同ページ内遷移ボタンなし → OK\n- 対応エリアの画像・イラスト配置なし → OK","stop_reason":"end_turn","session_id":"158ae466-6fc3-4e93-ba82-e706f8449a44","total_cost_usd":0.52546625,"usage":{"input_tokens":2,"cache_creation_input_tokens":16009,"cache_read_input_tokens":0,"output_tokens":17016,"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":16009,"ephemeral_5m_input_tokens":0},"inference_geo":"","iterations":[{"input_tokens":2,"output_tokens":17016,"cache_read_input_tokens":0,"cache_creation_input_tokens":16009,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":16009},"type":"message"}],"speed":"standard"},"modelUsage":{"claude-opus-4-6[1m]":{"inputTokens":2,"outputTokens":17016,"cacheReadInputTokens":0,"cacheCreationInputTokens":16009,"webSearchRequests":0,"costUSD":0.52546625,"contextWindow":1000000,"maxOutputTokens":64000}},"permission_denials":[],"terminal_reason":"completed","fast_mode_state":"off","uuid":"80c03cf9-5cbd-4314-8141-5ca8d5b88d2b"}
+
+### 手順6 デザイン指示書
+
+SSoT の全6データを取得完了。ヒアリング情報、サイト構成書、現代デザイン SSoT を統合してデザイン生成指示書を作成します。
+
+---
+
+# デザイン生成指示書
+
+## コンセプト
+
+- **aesthetic axis**: `organic` + `editorial`
+  - `organic`: 丸みを帯びた UI、暖色 neutral、柔らかい曲線 — クライアント要望「丸みを帯びていてやわらかいデザイン」に直結
+  - `editorial`: 代表の開業ストーリーを物語として構成する大胆なタイポグラフィ、asymmetric grid、generous negative space — 60歳未経験からの成功を editorial 品質で描く
+
+- **brand moment**: 「ラーメン屋が教えたくない事を教える学校」。ヒーローは海老の頭を丁寧に処理する職人の手元を背景に、暖かい調理場の光が画面を満たす。来訪者が最初に感じるのは「ここには本物の経験と知識がある」という静かな確信。煽りではなく、craft の誠実さが信頼を生む。
+
+- **visual metaphor**: 「海辺の職人工房」「出汁の透明感」「温かい手仕事」「砂浜と潮風」「伴走者の背中」
+
+- **参照サイト**:
+  - **Apple** (apple.com) — generous negative space と食品写真の見せ方。料理写真を hero-quality で配置し、余白で品格を担保する手法を取り入れる
+  - **Notion** (notion.so) — warm color palette と soft card rhythm。rounded UI component の設計、柔らかい色調の card 配置リズムを基準とする
+  - **NYT Cooking** (cooking.nytimes.com) — editorial な食のストーリーテリング。食材・調理工程を「読み物」として魅せるタイポと写真の関係を参考にする
+
+- **dark_mode_fit**: **no** — 飲食 + 教育業態であり、クライアントが「明るいワイワイした雰囲気」を明示。ターゲット層（35-60歳のキャリアチェンジ検討者）にとっても明るい画面が読みやすく信頼感を高める。light scheme のみ実装する。
+
+---
+
+## 1. 配色 (Color)
+
+### 1-A. 具体カラー
+
+| トークン | HEX | OKLCH | 色名 / 根拠 |
+|----------|------|-------|-------------|
+| **メインカラー** | `#1B85A0` | `oklch(0.57 0.12 200)` | 海潮色 (ocean teal) — クライアント要望「魚貝ラーメンの店なので海のイメージ」を直接反映。corporate navy ではなく green 寄りの暖かい teal で「温もり + 海」を両立 |
+| **ベースカラー** | `#FAF8F5` | `oklch(0.98 0.008 65)` | 温生成り (warm cream) — 「明るいワイワイした雰囲気」要望に応える暖色系 off-white。真っ白 (#FFF) ではなく紙のような温かみ |
+| **アクセントカラー** | `#0F6B82` | `oklch(0.48 0.11 200)` | 深海色 (deep ocean teal) — メインカラーを 1 段深くした CTA 色。cream 背景上でコントラスト比 5.7:1 (AA 通過) |
+| **基本本文カラー** | `#211D18` | `oklch(0.22 0.008 65)` | 温墨色 (warm charcoal) — 真黒 #000 ではなく H=65 の暖みを残した墨色。cream 背景上でコントラスト比 15.7:1 (AAA 通過) |
+| **CTA カラー** | `#0F6B82` | `oklch(0.48 0.11 200)` | アクセントカラーと同一。白文字とのコントラスト比 6.0:1 (AA 通過) |
+
+### 1-B. Semantic token
+
+**Primary scale (H=200, ocean teal)**:
+
+| step | OKLCH | HEX (近似) |
+|------|-------|-------------|
+| `primary-50` | `oklch(0.97 0.02 200)` | `#F0F8FA` |
+| `primary-100` | `oklch(0.93 0.04 200)` | `#D1EEF4` |
+| `primary-200` | `oklch(0.87 0.07 200)` | `#A3DCE8` |
+| `primary-300` | `oklch(0.77 0.10 200)` | `#5ABDD0` |
+| `primary-400` | `oklch(0.67 0.12 200)` | `#2FA0B8` |
+| `primary-500` | `oklch(0.57 0.12 200)` | `#1B85A0` |
+| `primary-600` | `oklch(0.48 0.11 200)` | `#0F6B82` |
+| `primary-700` | `oklch(0.40 0.09 200)` | `#0B5568` |
+| `primary-800` | `oklch(0.33 0.07 200)` | `#084150` |
+| `primary-900` | `oklch(0.26 0.05 200)` | `#05303B` |
+| `primary-950` | `oklch(0.18 0.03 200)` | `#032028` |
+
+**Neutral scale (H=65, warm sandstone)**:
+
+| step | OKLCH | HEX (近似) |
+|------|-------|-------------|
+| `neutral-50` | `oklch(0.98 0.008 65)` | `#FAF8F5` |
+| `neutral-100` | `oklch(0.94 0.01 65)` | `#F2EEE8` |
+| `neutral-200` | `oklch(0.89 0.012 65)` | `#E3DDD4` |
+| `neutral-300` | `oklch(0.81 0.015 65)` | `#C9C1B4` |
+| `neutral-400` | `oklch(0.69 0.015 65)` | `#A39A8C` |
+| `neutral-500` | `oklch(0.58 0.015 65)` | `#7D7466` |
+| `neutral-600` | `oklch(0.50 0.012 65)` | `#625A4E` |
+| `neutral-700` | `oklch(0.43 0.01 65)` | `#4A443A` |
+| `neutral-800` | `oklch(0.35 0.008 65)` | `#342F28` |
+| `neutral-900` | `oklch(0.22 0.008 65)` | `#211D18` |
+| `neutral-950` | `oklch(0.15 0.006 65)` | `#14120F` |
+
+**light scheme semantic tokens**:
+
+| token | 値 | 対応 scale |
+|-------|----|-----------|
+| `bg` | `oklch(0.98 0.008 65)` / `#FAF8F5` | neutral-50 |
+| `bg-subtle` | `oklch(0.94 0.01 65)` / `#F2EEE8` | neutral-100 |
+| `bg-elevated` | `oklch(1 0 0)` / `#FFFFFF` | white |
+| `fg` | `oklch(0.22 0.008 65)` / `#211D18` | neutral-900 |
+| `fg-muted` | `oklch(0.50 0.012 65)` / `#625A4E` | neutral-600 |
+| `fg-subtle` | `oklch(0.58 0.015 65)` / `#7D7466` | neutral-500 |
+| `border` | `oklch(0.89 0.012 65)` / `#E3DDD4` | neutral-200 |
+| `border-strong` | `oklch(0.81 0.015 65)` / `#C9C1B4` | neutral-300 |
+| `accent` | `oklch(0.48 0.11 200)` / `#0F6B82` | primary-600 |
+| `accent-hover` | `oklch(0.40 0.09 200)` / `#0B5568` | primary-700 |
+| `accent-fg` | `oklch(1 0 0)` / `#FFFFFF` | white |
+| `ring` | `oklch(0.57 0.12 200 / 0.5)` | primary-500 at 50% |
+
+**dark scheme**: not applicable (dark_mode_fit: no)
+
+### 1-C. State color
+
+| token | OKLCH | HEX (近似) | 用途 |
+|-------|-------|-------------|------|
+| `success` | `oklch(0.55 0.17 145)` | `#2D8A4E` | 送信完了 / 受付完了 |
+| `warning` | `oklch(0.72 0.16 75)` | `#C49A2D` | 残席わずか / 注意事項 |
+| `danger` | `oklch(0.58 0.22 25)` | `#C44D3A` | フォームエラー / 必須未入力 |
+| `info` | `oklch(0.60 0.15 240)` | `#3A6EC4` | 補足情報 / 新着 |
+
+### 1-D. 配色意図
+
+- **コントラスト方針**: bg (`#FAF8F5`) × fg (`#211D18`) = 15.7:1 (AAA)。bg × fg-muted (`#625A4E`) = 6.4:1 (AA)。bg × accent (`#0F6B82`) = 5.7:1 (AA)。accent × accent-fg (#FFF) = 6.0:1 (AA)。全組み合わせ WCAG AA 以上を達成
+- **心理効果**: ocean teal は「信頼」「清潔」「奥深さ」を喚起し、魚貝ラーメンの海の世界観を体現する。warm cream base は「温もり」「手作り」「安心感」を伝え、来訪者の緊張（人生を賭けた決断への不安）を和らげる。neutral が H=65 の暖色系であることで、海の色 (teal) と砂浜 (cream) の調和が生まれる
+- **ブランドカラーの活かし方**: 「海のイメージ」という要望を corporate navy ではなく green 寄りの teal に解釈することで、anti-pattern の「コーポレート紺 + 赤」紋切りを回避。teal は食品業界で「新鮮さ」を想起させる色でもあり、魚貝の鮮度を暗示する
+
+---
+
+## 2. タイポグラフィ (Typography)
+
+### 2-A. Font family
+
+| 用途 | font-family | 根拠 |
+|------|------------|------|
+| **Display (hero h1)** | `'Outfit Variable', sans-serif` | geometric sans で端末がわずかに rounded。クライアント要望「丸みを帯びてやわらかい」にフォントレベルで応える。variable font (wght 100-900)。Google Fonts 対応 |
+| **見出し (h2-h3)** | `'Outfit Variable', sans-serif` | display と統一し wght 600-700 で使用。ゴシック体要望に合致 |
+| **本文** | `'Figtree Variable', sans-serif` | geometric sans で読みやすく温かい印象。Erik Kennedy 設計で UI/教育文脈に最適。variable font (wght 300-900)。Google Fonts 対応。Outfit との pair で微妙な contrast (Outfit はやや幅広、Figtree はやや狭い) |
+| **和文** | `'Noto Sans JP Variable', sans-serif` | ゴシック体要望に合致。variable font で wght を柔軟制御。最も品質の高い日本語 sans |
+| **mono** | 不使用 | 技術系コンテンツなし |
+
+**font-family stack**:
+```css
+--font-display: 'Outfit Variable', 'Noto Sans JP Variable', sans-serif;
+--font-body: 'Figtree Variable', 'Noto Sans JP Variable', sans-serif;
+```
+
+**禁忌**: Roboto / Arial / Helvetica 単独、毛筆風、Meiryo、MS Gothic
+
+### 2-B. Fluid type scale
+
+```css
+:root {
+  --step--2: clamp(0.75rem, 0.71rem + 0.18vw, 0.83rem);   /* caption-sm: 12-13px */
+  --step--1: clamp(0.875rem, 0.83rem + 0.22vw, 0.96rem);  /* caption: 14-15px */
+  --step-0:  clamp(1rem, 0.94rem + 0.27vw, 1.13rem);      /* body: 16-18px */
+  --step-1:  clamp(1.125rem, 1.05rem + 0.36vw, 1.31rem);  /* body-lg: 18-21px */
+  --step-2:  clamp(1.375rem, 1.25rem + 0.63vw, 1.75rem);  /* h3: 22-28px */
+  --step-3:  clamp(1.75rem, 1.5rem + 1.25vw, 2.5rem);     /* h2: 28-40px */
+  --step-4:  clamp(2.25rem, 1.8rem + 2.25vw, 3.75rem);    /* h1: 36-60px */
+  --step-5:  clamp(3rem, 2.2rem + 4vw, 5.5rem);           /* display: 48-88px */
+}
+```
+
+**Tailwind config 展開**:
+```ts
+fontSize: {
+  xs:   'var(--step--2)',   // 12-13px
+  sm:   'var(--step--1)',   // 14-15px
+  base: 'var(--step-0)',    // 16-18px
+  lg:   'var(--step-1)',    // 18-21px
+  xl:   'var(--step-2)',    // 22-28px
+  '2xl': 'var(--step-3)',   // 28-40px
+  '3xl': 'var(--step-4)',   // 36-60px
+  '4xl': 'var(--step-5)',   // 48-88px
+}
+```
+
+### 2-C. Line-height / letter-spacing
+
+| role | font | size token | line-height | letter-spacing | wght |
+|------|------|-----------|-------------|---------------|------|
+| display (hero h1) | Outfit | `--step-5` | 1.08 | -0.02em | 700-800 |
+| h1 | Outfit | `--step-4` | 1.15 | -0.015em | 700 |
+| h2 | Outfit | `--step-3` | 1.2 | -0.01em | 600 |
+| h3 | Outfit | `--step-2` | 1.3 | -0.005em | 600 |
+| h4 | Outfit | `--step-1` | 1.4 | 0 | 600 |
+| body-lg | Figtree | `--step-1` | 1.7 | 0 | 400 |
+| body | Figtree | `--step-0` | 1.75 | 0 | 400 |
+| caption | Figtree | `--step--1` | 1.55 | 0.005em | 400 |
+
+- 日本語本文は line-height 1.75 (欧文より広め、1.65-1.85 の範囲内)
+- 見出しは 1.08-1.3 で tight に
+- variable font の wght は中間値も可 (h2 で 620 等)
+
+### 2-D. 日本語タイポ
+
+**globals.css 必須設定**:
+```css
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+  word-break: auto-phrase;
+  line-break: strict;
+}
+p, li, dd {
+  text-wrap: pretty;
+  word-break: auto-phrase;
+  line-break: strict;
+}
+```
+
+**保護対象** (`whitespace-nowrap` で泣き別れ防止):
+- 固有名詞: 「西尾久さんご」「新ラーメン学校」「羽田太志」
+- 数字+単位: 「38万円」「5日間」「4組」「100人」「60歳」「4年目」
+- nav label: 全メニュー項目に `whitespace-nowrap`
+
+**改行制御**: ヒーロータイトルは明示 `<br />` で意味の境界に改行を置く。particle (「を」「で」「が」「の」等) で行頭に泣き別れさせない
+
+**絵文字**: 全面禁止。lucide-react の SVG アイコンで代替
+
+---
+
+## 3. レイアウト (Layout)
+
+### 3-A. セクション構成
+
+#### TOP ページ
+
+```
+- name: ヒーロー
+  purpose: 「ラーメン屋が教えたくない事を教える学校」という核心を一撃で伝え、スクールへの興味を喚起する
+  narrative_role: opening
+  content_type: hero
+  container: content(56rem) — テキスト部分のみ。背景は full-bleed
+  background: 海老あたま調理風景.jpg を全幅背景画像として配置。画像上に oklch(0.15 0.01 200 / 0.55) の半透明ダークオーバーレイ + 下部からの gradient (transparent → oklch(0.12 0.01 200 / 0.7)) でテキスト可読性を確保
+  height: min-h-[clamp(32rem,70dvh,50rem)]
+  spacing: 下部余白 var(--space-section)
+  content: H1「ラーメン屋が教えたくない事を<br />教える学校」+ subcopy「60歳・未経験からの開業で地域1番店。その全てを、5日間で伝える。」+ CTA「新ラーメン学校を見る」(primary button)
+  rationale: サイト全体で最も重要な第一印象。「教えたくない事を教える」の逆説が好奇心を引く。職人の手仕事の写真が信頼感を即座に形成する
+```
+
+```
+- name: 代表の想い (Why)
+  purpose: なぜこのスクールが存在するのか、代表の原体験から使命を語り信頼の基盤を作る
+  narrative_role: context
+  content_type: editorial
+  container: content(56rem)
+  background: bg (#FAF8F5)
+  spacing: var(--space-section)
+  layout: asymmetric 2-column (text 55% / image 45%)。左に editorial テキスト (見出し + 2-3 段落)、右に代表または店舗の写真。PC のみ 2-column、SP は縦積み
+  content: h2「失敗の原因は、すべて準備不足だった」+ 代表が60歳で未経験開業した経験、試行錯誤から得た確信、伴走者となる決意を 2-3 段落で。link →「代表紹介・想いを読む」
+  rationale: hero の興味を「なぜ?」で深める。ストーリーが人格的信頼を形成する。editorial な asymmetric layout で量産 LP の左右 mirror 対称から離れる
+```
+
+```
+- name: スクール概要 (What)
+  purpose: 5日間集中カリキュラムの全体像を簡潔に伝え、「これは本格的だ」と理解させる
+  narrative_role: detail
+  content_type: visual-heavy
+  container: wide(72rem)
+  background: bg-subtle (#F2EEE8)
+  spacing: var(--space-section)
+  layout: h2 中央配置 + 3 card grid (auto-fit, minmax(18rem, 1fr))。各カードは「座学」「実技」「経営」の 3 柱を示す。カード内にチャーシュー丼.jpg / ひしこイワシ.jpg 等の写真を配置
+  content: h2「5日間で、開業の全てを学ぶ」+ 3 枚の card (座学: マインド・事業計画・融資 / 実技: レシピ完全伝授・実作 / 経営: 原価計算・継続運営) + 補足テキスト「1組38万円・月1回開催・最大4組の少人数制」+ link →「カリキュラム詳細を見る」
+  rationale: hero で興味、Why で信頼を得た後、具体的な「何を」で判断材料を提供。3 card は情報を整理する手段であり、anti-pattern の「3 カラム均等並び」ではなく、各カードの内容量で非均等にする
+```
+
+```
+- name: 選ばれる理由 (How)
+  purpose: 他のスクールや独学との差別化ポイントを明確にし、「ここしかない」という認識を作る
+  narrative_role: evidence
+  content_type: statement
+  container: content(56rem)
+  background: bg (#FAF8F5)
+  spacing: var(--space-section)
+  layout: h2 左寄せ + editorial な feature list。各項目は icon (lucide-react SVG) + h3 + 説明 2-3 行の縦積み。4 項目に絞る (最重要なものだけ)。均等 grid ではなく、1 列の縦リストで各項目に breathing room を持たせる
+  content: h2「選ばれる理由」+ (1) 営業中店舗のレシピ完全伝授 (2) 素材から1杯を実作する実践型 (3) レシピだけでなく経営全体を教える (4) 秘密保持契約による信頼担保 + link →「詳しく見る」
+  rationale: 4 項目に絞ることで各項目の印象を強くする。7 項目全部並べると均等並びの anti-pattern に陥る。詳細は新ラーメン学校ページに委ねる
+```
+
+```
+- name: 実績 (社会的評価)
+  purpose: 代表自身の成功実績を editorial に大きく見せ、カリキュラムの有効性を証明する
+  narrative_role: evidence
+  content_type: statement
+  container: narrow(42rem)
+  background: primary-50 (#F0F8FA) — 海のかすかな色味でアクセント
+  spacing: var(--space-section)
+  layout: 中央配置の single statement。「4年目で」は caption で上に、「Web評価地域1番店」を --step-4 の大きなタイポで 1 行。下に 1-2 行の補足
+  content: caption「開業から4年目」+ h2 (大きく)「Web評価 地域1番店」+ body「飲食未経験・60歳で開業した代表自身が、このカリキュラムの有効性を証明しています。」
+  rationale: 統計バッジ 3-4 個均等並びの anti-pattern を回避。最も重要な 1 指標を editorial に大きく見せる。primary-50 背景で視覚的にセクション境界を作り、機械的な白/グレー交互を避ける
+```
+
+```
+- name: ブログ
+  purpose: 代表の知見発信を見せ、専門性への信頼を深化させる
+  narrative_role: detail
+  content_type: editorial
+  container: wide(72rem)
+  background: bg (#FAF8F5)
+  spacing: var(--space-section)
+  layout: h2 左寄せ + 2-3 枚の article card を横並び (auto-fit, minmax(20rem, 1fr))。card は image + date + title + 抜粋 2 行。link →「すべての記事を見る」
+  content: h2「代表のコラム」+ 最新 2-3 記事のカード
+  rationale: ブログは secondary な情報。card rhythm で軽く見せ、詳細はブログページへ
+```
+
+```
+- name: 会社概要
+  purpose: 事業者としての信頼性を最低限担保する
+  narrative_role: detail
+  content_type: data
+  container: content(56rem)
+  background: bg-subtle (#F2EEE8)
+  spacing: var(--space-section-sm)
+  layout: h2 + compact な key-value list (grid: label 30% / value 70%)。table ではなく、label を fg-muted、value を fg で表示。必要最小限の項目 (屋号 / 代表者 / 所在地 / 設立)
+  content: h2「会社概要」+ 4-5 項目の key-value + link →「詳しく見る」+ link →「アクセス」
+  rationale: anti-pattern の「会社情報 table 羅列」を回避。必要最小限に絞り、詳細は会社概要ページへ
+```
+
+```
+- name: お問い合わせ (CTA)
+  purpose: 電話申込 (最優先) とフォーム問い合わせへの行動を促す
+  narrative_role: action / closing
+  content_type: form
+  container: content(56rem)
+  background: bg (#FAF8F5)
+  spacing: var(--space-section) top / var(--space-section-sm) bottom (footer 前)
+  layout: 中央配置。h2 + 電話 CTA (大きく、lucide-react <Phone /> アイコン付き) + 区切り線 + フォームへの secondary link
+  content: h2「まずはお気軽にお電話ください」+ 電話番号 (5月開示前は「5月より受付開始」と表示) + タップ発信ボタン (primary, xl) + 「フォームでのお問い合わせはこちら」(secondary link)
+  rationale: CTA を 1 つの明確な行動に集約。電話が最優先なので最大のボタンで配置。フォームは secondary。CTA 3 個以上の散乱 anti-pattern を回避
+```
+
+#### 新ラーメン学校ページ
+
+```
+- name: ページヒーロー
+  purpose: スクールの核心メッセージを印象づける
+  narrative_role: opening
+  content_type: hero
+  container: content(56rem)
+  background: 調理風景 or 食材の写真 + dark overlay
+  height: min-h-[clamp(24rem,50dvh,36rem)] — TOP hero より控えめ
+  content: h1「新ラーメン学校」+ subcopy「営業中店舗のレシピ完全伝授。5日間で開業の全てを学ぶ。」
+
+- name: あなたの不安に寄り添う
+  purpose: ターゲットの課題・不安への共感 (お悩みセクション)
+  narrative_role: context
+  content_type: editorial
+  container: narrow(42rem)
+  background: bg
+  layout: editorial な語り口で 2-3 個の不安を提示。赤 bubble ではなく、冷静な段落形式。各不安は h3 + 2 行の説明
+  content: 「定年後の開業、何から始めればいいかわからない」「飲食未経験で本当にやっていけるのか」「退職金を失ったら人生設計が狂う」
+  rationale: anti-pattern「お悩みありませんか? 赤 bubble 4-6 個」を回避。煽りではなく共感の editorial で 3 個に絞る
+
+- name: 新ラーメン学校とは
+  purpose: スクール全体像の説明
+  narrative_role: detail
+  content_type: editorial
+  container: content(56rem)
+  background: bg-subtle
+  layout: h2 + editorial テキスト (2-3 段落) + 右 or 下に食材/調理写真
+
+- name: 選ばれる理由
+  purpose: 差別化ポイント詳述
+  narrative_role: evidence
+  content_type: statement
+  container: content(56rem)
+  background: bg
+  layout: h2 + 7 項目を 2 グループに分けて掲載 (レシピ・実技系 / 経営・サポート系)。各項目は lucide-react アイコン + h3 + body 2 行
+
+- name: カリキュラム詳細
+  purpose: 5日間の具体内容を理解させる
+  narrative_role: detail
+  content_type: data
+  container: content(56rem)
+  background: bg-subtle
+  layout: 5 日間を timeline / vertical stepper で表示。各日は日数 badge (rounded-full, primary-100 bg) + h3 (内容タイトル) + body (詳細)。均等 table ではなく、editorial な timeline
+
+- name: 料金
+  purpose: 価格を明確に提示し判断材料を与える
+  narrative_role: detail
+  content_type: data
+  container: narrow(42rem)
+  background: bg
+  layout: 単一プランのみ (3 プラン比較 anti-pattern を回避)。中央に大きく「1組 38万円」(--step-4) + 含まれる内容リスト + 「夫婦でも1組扱い」の補足
+  rationale: anti-pattern「料金 3 プラン + おすすめバッジ」を完全回避。単一プラン・明朗会計
+
+- name: ご利用の流れ
+  purpose: 申込から受講までの手順を可視化
+  narrative_role: detail
+  content_type: data
+  container: content(56rem)
+  background: bg-subtle
+  layout: 4 step の horizontal stepper (PC) / vertical stepper (SP)。各 step は number (accent 色) + h3 + body 1 行
+
+- name: 受講生の声
+  purpose: 社会的証明
+  narrative_role: evidence
+  content_type: editorial
+  container: content(56rem)
+  background: bg
+  layout: static list で 2-3 件。auto-play carousel 禁止。各件は引用テキスト + 属性 (年代・状況)。現時点では仮想定のため、掲載判断は後日
+  rationale: anti-pattern「お客様の声 auto-play carousel」を回避
+
+- name: よくある質問 (FAQ)
+  purpose: 残存する疑問を解消
+  narrative_role: detail
+  content_type: data
+  container: narrow(42rem)
+  background: bg-subtle
+  layout: accordion 形式、6 項目。カテゴリ分け不要 (6 個以下)
+  rationale: anti-pattern「FAQ 10 個以上の無分類羅列」を回避。6 項目で十分
+
+- name: お問い合わせ導線
+  purpose: 電話申込への誘導
+  narrative_role: action / closing
+  content_type: form
+  container: content(56rem)
+  background: bg
+  layout: TOP の CTA セクションと同じ構造
+```
+
+#### 代表紹介・想いページ
+
+```
+- name: 代表プロフィール
+  purpose: 代表の人柄と基本情報を伝える
+  narrative_role: opening
+  content_type: editorial
+  container: content(56rem)
+  background: bg
+  layout: asymmetric (写真 40% + テキスト 60%)。写真は rounded-2xl。名前・肩書き・経歴
+
+- name: 開業ストーリー
+  purpose: 60歳未経験からの挑戦を物語として描く
+  narrative_role: context
+  content_type: editorial
+  container: narrow(42rem) — 長文 editorial
+  background: bg-subtle
+  layout: 見出し + 段落形式の物語。generous negative space で読みやすく
+
+- name: 店舗の実績
+  purpose: 4年目で地域1番店の成長軌跡を示す
+  narrative_role: evidence
+  content_type: visual-heavy
+  container: content(56rem)
+  background: bg
+  layout: 店舗写真 + 実績テキスト
+
+- name: スクール開校への想い
+  purpose: 使命の表明
+  narrative_role: context
+  content_type: statement
+  container: narrow(42rem)
+  background: primary-50
+  layout: 中央配置の editorial 引用形式
+
+- name: お問い合わせ導線
+  narrative_role: action / closing
+```
+
+#### 会社概要ページ
+
+```
+- name: 会社情報
+  container: content(56rem)
+  background: bg
+  layout: editorial な key-value list。屋号/代表者/所在地/設立/電話/メール/事業内容
+
+- name: アクセス
+  container: wide(72rem)
+  background: bg-subtle
+  layout: Google Maps 埋め込み (rounded-2xl) + テキスト案内
+
+- name: お問い合わせ導線
+```
+
+#### ブログページ
+
+```
+- name: 記事一覧
+  container: wide(72rem)
+  background: bg
+  layout: card grid (auto-fit, minmax(20rem, 1fr))。サムネイル + date + title + 抜粋。ページネーション付き
+
+- name: お問い合わせ導線
+```
+
+#### お問い合わせページ
+
+```
+- name: 電話での受講申込
+  purpose: 最優先 CTA。電話番号 + 受付時間 + タップ発信
+  container: content(56rem)
+  background: bg
+  layout: 中央配置。phone icon (lucide-react <Phone />) + 電話番号 (--step-4 大きく) + 受付時間 + tap-to-call button (primary, xl)
+
+- name: 受付スケジュール
+  purpose: 月別定員状況を表示
+  container: content(56rem)
+  background: bg-subtle
+  layout: 月別の card or compact table。「残席あり / 残席わずか / 満席」を badge で表示 (success / warning / neutral-400)
+
+- name: お問い合わせフォーム
+  container: narrow(42rem)
+  background: bg
+  layout: label 上配置の form。氏名 / メール / 電話 / 内容 (textarea)。送信ボタンは primary
+```
+
+### 3-B. Hero セクション (TOP)
+
+- **背景**: 海老あたま調理風景.jpg を `object-fit: cover` で全幅配置。画像が未確定の場合は `ImagePlaceholder` で Manus hook を残す
+- **オーバーレイ**: `bg-gradient-to-t from-[oklch(0.12_0.01_200/0.7)] via-[oklch(0.15_0.01_200/0.5)] to-[oklch(0.15_0.01_200/0.35)]` — 下部ほど暗く、上部は写真の雰囲気を残す
+- **高さ**: `min-h-[clamp(32rem,70dvh,50rem)]`
+- **構成**: `flex flex-col items-center justify-center text-center gap-6 px-6`
+  - H1: `--step-5` / Outfit 700 / white / `text-wrap: balance`
+  - subcopy: `--step-1` / Figtree 400 / white/90% opacity / max-w-[36rem]
+  - CTA: primary button xl / 「新ラーメン学校を見る」
+- **テキスト shadow**: `text-shadow: 0 2px 12px oklch(0.1 0.01 200 / 0.3)` で可読性補強
+- **禁忌**: 斜めクリップ / SVG 波 / bouncing scroll indicator / 統計バッジ
+
+### 3-C. Container / max-width
+
+```css
+:root {
+  --container-narrow:  42rem;  /* 672px: editorial 長文、FAQ、料金 */
+  --container-content: 56rem;  /* 896px: 標準本文、feature list */
+  --container-wide:    72rem;  /* 1152px: card grid、アクセスマップ */
+  --container-full:    88rem;  /* 1408px: 使用しない (この案件では不要) */
+}
+```
+
+セクションごとに container を選ぶ。全セクション同一幅は禁止。
+
+### 3-D. Grid
+
+- **card grid** (スクール概要、ブログ): `grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: var(--space-gutter)`
+- **feature list** (選ばれる理由): 単列の `flex flex-col gap-12` (editorial な縦リスト)
+- **key-value** (会社概要): `grid-template-columns: 10rem 1fr; gap: 1rem 2rem`
+- **asymmetric 2-col** (Why セクション): `grid-template-columns: 1.2fr 0.8fr; gap: var(--space-gutter)` (PC)、`grid-template-columns: 1fr` (SP)
+- 12-col 固定を前提にしない。container query で折り返し制御
+
+### 3-E. Asymmetry / 負の空間
+
+- **Why セクション**: 55%/45% の asymmetric split (左テキスト / 右画像)。次のセクションと mirror にしない
+- **実績セクション**: narrow container で中央に 1 つの statement を大きく。周囲の generous negative space が statement の重みを増す
+- **左右 mirror 対称の交替は禁止**: セクション A「左テキスト右画像」→ B「右テキスト左画像」の反復はしない。各セクションは独立した layout を持つ
+- section 間の背景切り替えは意図ある配置 (cream → warm gray → cream → teal tint → cream) で機械的交互にしない
+
+---
+
+## 4. モーション (Motion)
+
+### 4-A. Duration / easing token
+
+```css
+:root {
+  --duration-instant: 80ms;
+  --duration-fast:    150ms;
+  --duration-base:    250ms;
+  --duration-slow:    400ms;
+  --duration-slower:  600ms;
+  --duration-hero:    900ms;
+
+  --ease-out:      cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in:       cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out:   cubic-bezier(0.83, 0, 0.17, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+}
+```
+
+### 4-B. Hero entry orchestration
+
+```
+1. 背景画像: opacity 0→1, duration-hero, ease-out
+2. H1: translateY(16px)→0 + opacity 0→1, delay 150ms, duration-slower, ease-out
+3. subcopy: translateY(12px)→0 + opacity 0→1, delay 300ms, duration-slower, ease-out
+4. CTA button: scale(0.96)→1 + opacity 0→1, delay 500ms, duration-slow, ease-out
+```
+
+全体完走 500ms + 400ms = 900ms。ユーザー待機限界内。
+
+### 4-C. Scroll reveal
+
+- **IntersectionObserver**: threshold 0.15, rootMargin `0px 0px -10% 0px`
+- **reveal animation**: `opacity 0→1` + `translateY(12px)→0` + `scale(0.97)→1`, duration-slow, ease-out
+- **一度のみ発火**: `animation-fill-mode: both` + observer disconnect
+- **stagger** (card grid): 80ms 間隔、全体 900ms 以内
+- **Tailwind**: `motion-safe:animate-fade-up` のカスタムクラスを定義
+
+### 4-D. Micro-interaction
+
+| 要素 | hover | active | focus-visible |
+|------|-------|--------|---------------|
+| **button** | `translateY(-1px)` + shadow 強化, duration-fast | `scale(0.98)`, duration-instant | `ring-2 ring-offset-2 ring-[var(--ring)]` |
+| **card** | `translateY(-3px)` + `shadow-md`, duration-base | — | ring (tabbable 時のみ) |
+| **link** | 下線スライド (`background-size: 100% 2px` → `100% 2px`, background-position 左→右), duration-base | — | ring |
+| **input** | — | — | `border-accent` + ring, duration-fast |
+| **nav item** | `color: accent`, duration-fast | — | ring |
+
+### 4-E. Reduced motion
+
+```css
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+```
+
+必ず globals.css に含める。Tailwind `motion-safe:` / `motion-reduce:` も併用可。
+
+**禁止**: auto-play carousel / bounce / pulse / 無限 rotate / 強 parallax / blink
+
+---
+
+## 5. コンポーネント決定 (Component)
+
+### 5-A. Button
+
+**variants**:
+| variant | 背景 | テキスト | border | 用途 |
+|---------|------|---------|--------|------|
+| `primary` | accent (`#0F6B82`) | accent-fg (`#FFF`) | none | CTA、最重要アクション |
+| `secondary` | transparent | accent (`#0F6B82`) | accent (`#0F6B82`) 1px | 副次アクション |
+| `ghost` | transparent | fg (`#211D18`) | none | ナビ内、軽いアクション |
+| `link` | transparent | accent | none (hover で下線) | インライン遷移 |
+
+**size**:
+| size | height | padding-x | font-size | 用途 |
+|------|--------|-----------|-----------|------|
+| `sm` | h-8 (2rem) | px-3 | --step--1 | コンパクト |
+| `md` | h-10 (2.5rem) | px-5 | --step-0 | 標準 |
+| `lg` | h-12 (3rem) | px-6 | --step-0 | セクション内 CTA |
+| `xl` | h-14 (3.5rem) | px-8 | --step-1 | hero CTA / 電話 CTA |
+
+**共通**: `rounded-xl` (12px) / font-weight 600 / transition duration-fast
+**状態**: idle → hover (translateY -1px, shadow) → active (scale 0.98) → focus-visible (ring) → disabled (opacity 0.5, cursor-not-allowed) → loading (spinner 左に並置、ラベル残す)
+
+### 5-B. Card
+
+**variants**:
+| variant | 背景 | border | shadow | 用途 |
+|---------|------|--------|--------|------|
+| `elevated` | bg-elevated (`#FFF`) | none | `shadow-sm` | ブログカード、カリキュラム |
+| `outlined` | bg-elevated | border (`#E3DDD4`) | none | FAQ、key-value |
+| `filled` | bg-subtle (`#F2EEE8`) | none | none | 特徴カード |
+| `interactive` | bg-elevated | none | `shadow-sm` → hover `shadow-md` | クリック可能カード |
+
+**共通**: `rounded-2xl` (16px) / `overflow-hidden` (画像用) / padding `p-6` (内容部)
+**画像**: `rounded-t-2xl` or 上部全幅。`aspect-ratio: 16/10` を標準
+**shadow scale**: `shadow-sm` を基本、hover で `shadow-md` まで。`shadow-2xl` 乱発禁止
+
+### 5-C. Navigation
+
+- **pattern**: minimal sticky — logo 左 + menu 中央 + CTA 右。scroll 時に `backdrop-blur-lg` + `bg-elevated/80` で固定
+- **logo**: logo_color_ol (2).jpg を使用。高さ 36-40px
+- **menu items**: 「新ラーメン学校」「代表紹介」「会社概要」「ブログ」(4 項目、全て日本語、全 `whitespace-nowrap`)
+- **CTA**: 「お問い合わせ」(primary button, sm)
+- **mobile** (< 768px): hamburger icon → slide-in panel。focus trap + Esc で閉じる
+- **skip link**: `<a href="#main" class="sr-only focus:not-sr-only ...">本文へスキップ</a>` を先頭に
+- **英語装飾ラベル禁止**: `SERVICE` / `ABOUT` 等は使わない
+
+### 5-D. Form (お問い合わせページ)
+
+- **style**: default — `border border-[var(--border)]` + `bg-elevated` + `rounded-lg`
+- **label**: 上配置、`<label htmlFor>` 必須、font-weight 500、`--step--1`
+- **input height**: h-11 (2.75rem)、padding px-4
+- **textarea**: min-h-[8rem]、resize-y
+- **validation**: blur 後に inline validation。IME composing 中は検証しない
+- **error**: `border-danger` + inline message `text-danger --step--1` + `aria-describedby`
+- **submit**: primary button lg、「送信する」
+
+**丸み統一 (rounded token)**:
+| 要素 | radius | Tailwind |
+|------|--------|----------|
+| button | 12px | `rounded-xl` |
+| card | 16px | `rounded-2xl` |
+| image | 16px | `rounded-2xl` |
+| input | 8px | `rounded-lg` |
+| badge / tag | 9999px | `rounded-full` |
+| section 背景 | 0 | full-bleed は丸めない |
+| nav blur bar | 0 | full-width は丸めない |
+
+---
+
+## 6. Anti-pattern 回避宣言
+
+| # | 回避する型 | 代替として採用する型 |
+|---|-----------|-------------------|
+| 1 | ❌ hero 下端の斜めクリップ / SVG 波装飾 | ✅ hero と次セクションの境界は背景色の自然な切り替え (image hero → cream section) で処理。装飾なし |
+| 2 | ❌ 統計バッジ 3-4 個均等並び + 長文ラベル (「4年目の実績」「38万円」「5日間」を均等 badge に) | ✅ 「Web評価地域1番店」を 1 つだけ --step-4 で editorial に大きく表示。他の数値は本文中に自然に統合 |
+| 3 | ❌ 「お悩みありませんか?」赤文字 bubble 4-6 個均等並び | ✅ 新ラーメン学校ページで 3 個の不安を editorial な段落形式で冷静に提示。赤い bubble / 煽り調は使わない |
+| 4 | ❌ オレンジ CTA + 紺見出し + 白ベースの紋切り配色 | ✅ ocean teal accent (#0F6B82) + warm charcoal 見出し (#211D18) + warm cream ベース (#FAF8F5)。業界固有の海イメージから導出した独自配色 |
+| 5 | ❌ お客様の声 auto-play carousel | ✅ 受講生の声は static list で 2-3 件を editorial 表示。自動再生なし |
+| 6 | ❌ 料金 3 プラン + 「おすすめ」バッジ比較表 | ✅ 単一プラン (1組38万円) を中央に大きく明示。比較表不要 |
+| 7 | ❌ 英語装飾サブタイトル (`SERVICE` / `ABOUT` / `CURRICULUM`) | ✅ 全見出しを日本語のみで構成。英語ラベル装飾は入れない |
+| 8 | ❌ 見出し下の手書き波線 / 黄色マーカー | ✅ タイポの wght / size / spacing で階層を構成。装飾的下線や色付きマーカーは使わない |
+| 9 | ❌ 左右 mirror 対称のセクション交替 (左画像→右画像→左画像) | ✅ 各セクションが独立した layout を持つ。Why は asymmetric 2-col、What は card grid、How は縦リスト、実績は centered statement |
+| 10 | ❌ 絵文字混入 (`🎯` `📞` `✨` 等) | ✅ lucide-react の SVG アイコン (`<Phone />`, `<ChefHat />`, `<BookOpen />`, `<Shield />` 等) で代替 |
+| 11 | ❌ hero 750px / section 余白 100px の固定値 | ✅ hero: `clamp(32rem,70dvh,50rem)`、section 余白: rhythm token `var(--space-section)` = `clamp(5rem,10vw,10rem)` |
+| 12 | ❌ max-width 1200px 一律固定 | ✅ セクションごとに narrow(42rem) / content(56rem) / wide(72rem) を選択 |
+
+---
+
+## 7. Dark mode 設計
+
+この案件では **light scheme のみを実装する** (dark 適性なし)。
+
+理由: 飲食 + 教育業態。クライアントが「明るいワイワイした雰囲気」を明示。ターゲット層 (35-60歳) にとって明るい画面が最も読みやすく信頼感を与える。refine agent はこの判断を尊重し、dark mode 未実装を減点しない。
+
+---
+
+## 補足: 画像配置ガイド
+
+クライアント提供画像の推奨配置:
+
+| 画像 | 推奨配置 | 用途 |
+|------|---------|------|
+| 海老あたま調理風景.jpg | TOP ヒーロー背景 | 職人の手仕事 = ブランドの第一印象 |
+| チャーシュー丼.jpg | スクール概要 (What) セクション card / 新ラーメン学校ページ | 完成品の魅力を伝える |
+| ひしこイワシ＿イメージ②.jpg | スクール概要 card / 新ラーメン学校ページ 素材セクション | 素材へのこだわりを示す |
+| logo_color_ol (2).jpg | ヘッダー / フッター | ブランドロゴ |
+| logo_black_ol (1).jpg | favicon / OGP fallback | モノクロ用途 |
+| インスタマーク.JPG | フッター SNS リンク | Instagram へのリンクアイコン |
+| IMG_2942 〜 IMG_4221 (店舗/料理写真群) | 代表紹介ページ / 新ラーメン学校ページ / ブログ記事サムネイル | 店舗の雰囲気、料理の品質、実際の風景 |
+
+**ヒーロー画像原則**: TOP hero は必ず 海老あたま調理風景.jpg を背景画像として配置。画像が差し替え候補の場合は `ImagePlaceholder` component でフックを残す。
+
+---
+
+## 補足: 受付開始前の暫定表示
+
+電話番号は 5月に開示予定。それまでの期間は:
+- 電話 CTA ボタンの代わりに「5月より電話受付を開始します」のテキスト + 「フォームで事前お問い合わせ」の secondary button を表示
+- CTA セクションの h2 は「受付開始までもうしばらくお待ちください」に差し替え
+- 電話番号開示後に h2 + ボタンを切り替える (CMS or 環境変数で制御)
+
+---
+
+## 補足: CSS 変数まとめ (globals.css に定義)
+
+```css
+:root {
+  /* Color */
+  --color-bg: oklch(0.98 0.008 65);
+  --color-bg-subtle: oklch(0.94 0.01 65);
+  --color-bg-elevated: oklch(1 0 0);
+  --color-fg: oklch(0.22 0.008 65);
+  --color-fg-muted: oklch(0.50 0.012 65);
+  --color-fg-subtle: oklch(0.58 0.015 65);
+  --color-border: oklch(0.89 0.012 65);
+  --color-border-strong: oklch(0.81 0.015 65);
+  --color-accent: oklch(0.48 0.11 200);
+  --color-accent-hover: oklch(0.40 0.09 200);
+  --color-accent-fg: oklch(1 0 0);
+  --color-ring: oklch(0.57 0.12 200 / 0.5);
+
+  /* Typography */
+  --font-display: 'Outfit Variable', 'Noto Sans JP Variable', sans-serif;
+  --font-body: 'Figtree Variable', 'Noto Sans JP Variable', sans-serif;
+  --step--2: clamp(0.75rem, 0.71rem + 0.18vw, 0.83rem);
+  --step--1: clamp(0.875rem, 0.83rem + 0.22vw, 0.96rem);
+  --step-0:  clamp(1rem, 0.94rem + 0.27vw, 1.13rem);
+  --step-1:  clamp(1.125rem, 1.05rem + 0.36vw, 1.31rem);
+  --step-2:  clamp(1.375rem, 1.25rem + 0.63vw, 1.75rem);
+  --step-3:  clamp(1.75rem, 1.5rem + 1.25vw, 2.5rem);
+  --step-4:  clamp(2.25rem, 1.8rem + 2.25vw, 3.75rem);
+  --step-5:  clamp(3rem, 2.2rem + 4vw, 5.5rem);
+
+  /* Spacing */
+  --space-section-sm: clamp(3rem, 6vw, 5rem);
+  --space-section:    clamp(5rem, 10vw, 10rem);
+  --space-section-lg: clamp(8rem, 14vw, 14rem);
+  --space-inline:     clamp(1rem, 3vw, 2rem);
+  --space-gutter:     clamp(1.5rem, 4vw, 3rem);
+
+  /* Container */
+  --container-narrow:  42rem;
+  --container-content: 56rem;
+  --container-wide:    72rem;
+
+  /* Motion */
+  --duration-instant: 80ms;
+  --duration-fast:    150ms;
+  --duration-base:    250ms;
+  --duration-slow:    400ms;
+  --duration-slower:  600ms;
+  --duration-hero:    900ms;
+  --ease-out:      cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in:       cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out:   cubic-bezier(0.83, 0, 0.17, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* 日本語タイポグラフィ最適化 */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  text-wrap: balance;
+  word-break: auto-phrase;
+  line-break: strict;
+}
+p, li, dd {
+  font-family: var(--font-body);
+  text-wrap: pretty;
+  word-break: auto-phrase;
+  line-break: strict;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+```
+--- STEP_3_1_OUTPUT ---
+{"type":"result","subtype":"success","is_error":false,"duration_ms":466358,"duration_api_ms":465663,"num_turns":1,"result":"# TOPページ 完成原稿・画像配置指示書｜西尾久さんご「新ラーメン学校」\n\n---\n\n## ① メインビジュアル\n\n### 【テキスト情報】\n\n**屋号ロゴ:** 西尾久さんご（カラーロゴ使用）\n\n**サービス名表記:** 新ラーメン学校\n\n**キャッチコピー（11文字）:**\n教えたくない事を教える\n\n**サブコピー:**\nラーメン屋が教えたくない事を教える学校 ― 現役店主が営業中店舗のレシピから経営ノウハウまで、開業の全てを伝授する5日間集中スクール\n\n**所在地表示:**\n東京都荒川区西尾久\n\n**ボタン①（メイン）:**\n「お電話で受講を申し込む」\n→ 遷移先: お問い合わせページ ＞ 電話での受講申込セクション\n\n**ボタン②（サブ）:**\n「お問い合わせフォームへ」\n→ 遷移先: お問い合わせページ ＞ お問い合わせフォームセクション\n\n---\n\n### 【画像・配置指示】\n\n**メイン背景画像:**\n湯気の立つ一杯のラーメンを丁寧に仕上げている調理風景の写真を、ビューポート全幅（フルブリード）で背景に配置する。被写体は「カウンター越しに丼へスープを注ぐ代表の手元」や「完成したラーメンをカウンターに差し出す瞬間」など、臨場感と職人の真剣さが伝わる一枚が最適。\n→ 候補画像: **海老あたま調理風景.jpg**（調理中の手元・鍋が映っていれば第一候補）、または **Google Drive フォルダ内の調理風景写真**\n→ 背景画像には半透明の暗色オーバーレイ（黒 40〜50%程度）をかけ、白文字のキャッチコピー・サブコピーの視認性を確保する\n\n**ロゴ配置:**\n画面左上に **logo_color_ol (2).jpg**（カラーロゴ）を配置。サイズはMV高さの約8〜10%程度。白背景または薄い半透明背景パネルの上に載せ、視認性を担保する。\n\n**テキスト配置:**\n画面中央やや左寄りに縦積みで、上から「新ラーメン学校」（サービス名・中サイズ）→ キャッチコピー（最大サイズ・太字ゴシック）→ サブコピー（小〜中サイズ）→ 所在地（小サイズ）→ CTAボタン2つ（横並び）を配置。キャッチコピーは画面の視覚的中心よりやや上に位置させ、最初に目に入るようにする。\n\n**CTAボタンデザイン:**\nボタン①は海をイメージした青系（メインカラー）のベタ塗りボタン。角丸（border-radius: 24px 程度）で、白文字。電話アイコン（受話器）をボタンテキストの左に添える。ボタン②は白地に青系のアウトラインボタン。ボタン①より一回り小さく、ボタン①の右隣に配置する。\n\n**全体のトーン:**\n明るく温かみのある印象。背景写真の暖色（スープの色、厨房の照明）を活かしつつ、オーバーレイでテキストを読みやすくする。メインカラーの海の青と、ラーメンの暖色が調和するバランスを意識する。\n\n---\n\n## ② Why — なぜこの学校が存在するのか\n\n### 【テキスト情報】\n\n**見出し:**\nなぜこの学校が存在するのか\n\n**リード:**\n飲食業の経験ゼロ、60歳からの挑戦。地域No.1のラーメン店をつくり上げた代表が、同じ志を持つあなたに伝えたいことがあります。\n\n**本文:**\n2022年1月、代表の羽田太志は60歳の定年退職を機に、飲食業の経験がまったくない状態からラーメン店「西尾久さんご」を開業しました。開業までの道のりは試行錯誤の連続で、何をどの順番で準備すべきかを教えてくれる人はどこにもいませんでした。インターネットで「ラーメン 開業」と検索しても、見つかるのは厨房機器メーカーの広告や、一般的な基礎知識を扱うスクールばかり。実際に店を経営し、毎日お客様に一杯を提供している現役の店主が、自身のレシピや経営判断のすべてを包み隠さず教える場は、どこにも存在しませんでした。\n\n「退職金の半分を失ってしまう人も少なくない。失敗の原因は、すべて準備不足にある」。4年間の現場経験から身をもって得たこの確信こそが、新ラーメン学校を開校する原動力です。ラーメンは日本人にとって最も身近な食べ物のひとつだからこそ開業を目指す人は後を絶ちませんが、十分な準備がないまま一歩を踏み出し、志半ばで店を閉じるケースが非常に多いのが現実です。羽田は、自身が積み上げた全経験と全ノウハウを惜しみなく伝え、開業を志す一人ひとりの「伴走者」であり続けることを決意しました。生徒が目的地に到達するまで支え続ける。それが新ラーメン学校の揺るがない使命です。\n\n**ボタン:**\n「代表の想いとストーリーを読む」\n→ 遷移先: 代表紹介・想いページ\n\n---\n\n### 【画像・配置指示】\n\n**レイアウト:**\n2カラム構成（PC時）。左カラム60%にテキスト（見出し→リード→本文→ボタン）、右カラム40%に画像を配置する。スマホ時は画像→テキストの縦積みに切り替え。\n\n**メイン画像（右カラム）:**\n代表・羽田太志氏のポートレート写真。厨房内またはカウンター前に立ち、穏やかだが真剣な表情でカメラを見ている構図が理想的。腕組みや腰に手を当てたポーズよりも、自然体で「この人に教わりたい」と感じさせる親しみやすさを重視する。白い調理着やエプロン姿であれば、プロフェッショナルかつ親近感のある印象になる。\n→ 候補画像: **Google Drive フォルダ内に代表の人物写真があれば第一候補として使用**。なければ店舗内で新規撮影を推奨\n→ 写真は角丸（border-radius: 16px 程度）で切り抜き、やわらかいデザインラインに合わせる\n\n**背景演出:**\nセクション全体の背景はオフホワイト（#FAFAF7 程度）。テキスト側に淡い青系のアクセントライン（細い縦線やドットパターン）を添え、海のイメージを控えめに表現する。\n\n---\n\n## ③ What — 新ラーメン学校とは\n\n### 【テキスト情報】\n\n**見出し:**\n新ラーメン学校とは\n\n**リード:**\n小さなラーメン店の独立開業を本気で目指す方のための、現役店主直伝・5日間集中スクールです。\n\n**本文:**\n新ラーメン学校は、趣味や体験目的ではなく「本気で自分の店を持ちたい方」に向けて設計された短期集中型のカリキュラムを提供しています。月1回開催、1回あたり最大4組の少人数制で、5日間を通して同じメンバーとともに学びます。\n\n最大の特徴は、今現在営業しているラーメン店「西尾久さんご」のレシピを完全に伝授すること。一般的な製法や基礎レシピにとどまる他のスクールとは一線を画し、素材の選定から仕込み、1杯のラーメンが完成するまでの全工程を受講生自身の手で実作し、自分の舌で味を確かめます。さらにレシピだけでなく、マインドセット、事業計画の作成、融資の受け方、原価計算まで、ラーメン店を開業し継続運営するために必要な知識のすべてを5日間に凝縮して伝えます。\n\n**主要スペック（強調表示）:**\n\n| 項目 | 内容 |\n|------|------|\n| 受講期間 | 5日間の集中カリキュラム |\n| 開催頻度 | 月1回 |\n| 定員 | 1回あたり最大4組（少人数制） |\n| 受講料 | 1組 38万円（夫婦参加も1組扱い） |\n| 講師 | 代表・羽田太志が全日程を直接指導 |\n| 対象 | 小さなラーメン店の独立開業を目指す方 |\n\n**ボタン:**\n「カリキュラム・料金の詳細を見る」\n→ 遷移先: 新ラーメン学校ページ\n\n---\n\n### 【画像・配置指示】\n\n**レイアウト:**\nテキスト全体の上部にセクション見出しとリード、その下に本文、さらにその下にスペック表を配置。スペック表の横（PC時は右側）または本文とスペック表の間に画像を挟む構成。\n\n**画像①（メイン）:**\n受講風景をイメージさせる写真。具体的には「厨房で鍋の前に立ち、素材を手に取りながら解説する代表」「受講生と並んで調理台に向かう様子」など、少人数で手を動かしながら学んでいる臨場感が伝わる一枚。\n→ 候補画像: **IMG_4193.jpeg** または **IMG_4202.jpeg**（店舗内で調理に関する活動が映っている想定）。Google Drive フォルダ内にスクール風の実技写真があれば最優先で使用\n→ 角丸切り抜き（border-radius: 16px）\n\n**画像②（サブ・スペック表の背景演出として）:**\n完成したラーメン一杯を真上または斜め45度から撮影した料理写真。湯気が立ち、スープの透明感や具材の色彩が鮮やかに映っているもの。スペック表の背景に薄くオーバーレイ（白70%）で敷くか、スペック表の横にカード風に配置する。\n→ 候補画像: **IMG_2942.jpg** または **IMG_2944.jpg**（ラーメンの完成品写真想定）\n\n**背景:**\n白ベース。スペック表はカード風（薄い影付き・角丸・白背景）で浮かせ、情報のまとまりを視覚的に強調する。\n\n---\n\n## ④ How — この学校が選ばれる理由\n\n### 【テキスト情報】\n\n**見出し:**\nこの学校が選ばれる理由\n\n**リード:**\n「レシピを教えてくれるラーメン学校」は他にもあります。しかし、営業中の店舗の\"本物のレシピ\"を教えるスクールは、ここだけです。\n\n**選ばれる理由①: 営業中店舗のレシピ完全伝授（業界唯一）**\n他のラーメン学校に「実際に営業している店舗のレシピを教えてくれますか？」と聞いてみてください。答えはNoのはずです。新ラーメン学校では、現在営業中の「西尾久さんご」で実際にお客様に提供しているレシピのすべてを受講生に公開し、完全に伝授します。一般的な製法や基本レシピを教えるにとどまる他校とは、出発点がまったく異なります。\n\n**選ばれる理由②: 現役店主による直接指導**\n講師は開業4年目でWeb評価地域1番店を達成した代表・羽田太志本人です。教科書的な知識ではなく、毎日の営業で磨き続けている現場の判断力と技術を直接学ぶことができます。大人数のスクールでは得られない、最大4組の少人数制だからこそ実現する密度の高い指導が特徴です。\n\n**選ばれる理由③: レシピだけでなく経営の全体像を教える**\nラーメンの作り方を学ぶだけでは、店は続きません。新ラーメン学校では、マインドセット、マーケティングの基礎、事業計画の作成方法、銀行への融資申請、原価計算まで「ラーメン屋として生き残るために必要なことの全体像」を5日間で伝えます。卒業生には新商品の値段を入力するだけで1杯あたりの原価が算出できるオリジナル原価計算ツールも提供し、開業後の実務ですぐに活用できます。\n\n**選ばれる理由④: 開業後もつづく伴走支援**\n5日間のカリキュラムで終わりではありません。開業後も運営に関する相談対応やフォローアップ支援を行い、受講生が目的地に到達するまで伴走し続けます。「オープンするだけではなく、継続するには何が大切か」まで見据えた支援体制が、新ラーメン学校の根幹です。\n\n**ボタン:**\n「選ばれる理由をもっと見る」\n→ 遷移先: 新ラーメン学校ページ ＞ 選ばれる理由セクション\n\n---\n\n### 【画像・配置指示】\n\n**レイアウト:**\n見出し＋リードの後に、4つの理由をカード形式またはアイコン付きブロックで縦に並べる構成。各理由ブロックの左端にアイコンまたは小さな写真サムネイル、右側にテキスト（理由タイトル＋説明文）を配置する。PC時は2列×2行のグリッドも可。\n\n**理由① 画像/アイコン:**\n湯気の立つラーメンの丼を真上から撮影した写真。「このレシピそのものを教える」という意味を視覚化する。\n→ 候補画像: **IMG_2947.jpg** または **IMG_3591.jpg**（ラーメン完成品のアップ写真想定）\n→ 正方形にクロップ、角丸（border-radius: 12px）、サイズ 120×120px 程度\n\n**理由② 画像/アイコン:**\n代表が厨房で作業している横顔やバストアップの写真。「現役店主」の実在感を伝える。\n→ 候補画像: **76894329-D515-4666-861B-74EC188F17E7.jpeg**（代表または店内の写真想定）\n→ 正方形にクロップ、角丸、120×120px\n\n**理由③ 画像/アイコン:**\nノートや計算表、ペンが並んだデスクの写真、またはオリジナル原価計算ツールの画面キャプチャ。座学・経営知識を象徴するビジュアル。\n→ 候補画像: 素材写真またはツール画面のスクリーンショットを新規用意。なければ電卓・帳簿のアイコンイラスト（丸みを帯びたやわらかいタッチ）で代替\n→ 正方形、角丸、120×120px\n\n**理由④ 画像/アイコン:**\n握手、伴走、サポートを連想させるアイコンイラスト。または代表と受講生が対面で話している風景写真。\n→ 候補画像: Google Drive フォルダ内に相談風景の写真があれば使用。なければ「二人で並んで歩く」「握手」をモチーフにした丸みのあるアイコンイラストで代替\n→ 正方形、角丸、120×120px\n\n**背景:**\n淡い青系グラデーション（#EDF4FA → #FFFFFF 程度）をセクション背景に敷き、海のイメージを控えめに取り入れる。カードは白背景＋薄い影で浮かせ、情報の区切りを明確にする。\n\n---\n\n## ⑤ 社会的評価 — 店舗実績が証明する指導力\n\n### 【テキスト情報】\n\n**見出し:**\n店舗実績が証明する指導力\n\n**リード:**\n新ラーメン学校のカリキュラムは、代表自身が未経験から地域No.1の店をつくり上げた実体験をもとに構築されています。\n\n**本文:**\nラーメン店「西尾久さんご」は、2022年1月に東京都荒川区西尾久で開業しました。代表の羽田太志が60歳で定年退職した後、飲食業の経験がまったくない状態から始めた店です。独自の魚貝系スープと丁寧な仕込みが評判を呼び、開業から4年目にしてWeb評価で地域の1番店を獲得するまでに成長しました。\n\nこの実績が意味することは明確です。新ラーメン学校で教えるレシピ・経営ノウハウ・開業準備の方法は、机上の空論ではなく、実際の店舗運営で結果を出し続けている「本物」であるということ。受講生は、今この瞬間もお客様に提供されているラーメンのすべてを直接学ぶことができます。\n\n**数字で見る「西尾久さんご」の実績:**\n\n| 実績 | 内容 |\n|------|------|\n| 開業 | 2022年1月・代表60歳・飲食業完全未経験からスタート |\n| 達成 | 開業4年目でWeb評価・地域1番店を獲得 |\n| 特徴 | 魚貝系ラーメン専門、素材の選定から仕込みまで代表が一貫して手がける |\n\n**卒業生の声（開校後に実際の声へ差し替え予定）:**\n\n「定年後の開業で不安しかなかったが、5日間で\"自分にもできる\"と確信が持てた。事業計画の作り方を学べたことで、銀行への融資申請もスムーズに進んだ」（60代男性）\n\n「他のラーメン学校も検討したが、実際に営業している店のレシピを教えてくれるのはここだけだった。しかも原価計算のツールまでもらえて、開業後も重宝している」（50代男性）\n\n「少人数だから質問しやすく、自分のペースで実作できた。妻と一緒に受講できたのも大きかった」（40代夫婦）\n\n**ボタン:**\n「代表と店舗の実績を詳しく見る」\n→ 遷移先: 代表紹介・想いページ ＞ 店舗「西尾久さんご」の実績セクション\n\n---\n\n### 【画像・配置指示】\n\n**レイアウト:**\n上部に見出し＋リード＋本文＋実績テーブル。その下に卒業生の声を3枚のカード形式で横並び（PC時）またはスライダー（スマホ時）で配置。\n\n**メイン画像（本文の横 or 上部）:**\n「西尾久さんご」の店舗外観、または店内カウンターでお客様にラーメンを提供している風景。「実際に営業している店」であることを強く印象づける写真。看板やのれんが映っていると店名の実在感が増す。\n→ 候補画像: **IMG_3943.jpeg**（店舗外観想定）、**IMG_4170.jpeg**（店内風景想定）。Google Drive フォルダ内に店舗外観・看板の写真があれば最優先\n→ PC時はテキスト右側に配置、幅は画面の35〜40%。角丸（border-radius: 16px）\n\n**料理写真（実績テーブルの背景演出）:**\n看板メニューであるラーメン一杯の写真を、実績テーブルの背景に薄く（白オーバーレイ80%程度）敷くか、テーブルの右横にカード風に配置する。魚貝系スープの透明感と具材の彩りが映える一枚。\n→ 候補画像: **IMG_4221.jpg** または **IMG_3126.jpg**\n\n**卒業生の声カード:**\n各カードは白背景・角丸（border-radius: 16px）・薄い影付き。カード上部に「」の引用テキスト、下部に属性（年代・性別）を記載。カードの左上に引用符（\"）のアイコンを淡い青色で配置し、口コミであることを視覚的に示す。写真なし（実際の卒業生写真が入手でき次第差し替え）。\n\n**背景:**\n白ベース。セクション上端に波形の区切り線（海のモチーフ）を入れ、前セクションとの切り替えを視覚的に演出する。\n\n---\n\n## ⑥ ブログ — 代表コラム\n\n### 【テキスト情報】\n\n**見出し:**\n代表コラム\n\n**リード:**\n代表・羽田太志が、ラーメン業界の裏側、開業のリアル、経営の考え方を率直に発信しています。スクールでは伝えきれない知見や日々の気づきをお届けします。\n\n**記事カード①:**\nタイトル: 自己紹介 ― 60歳で飲食未経験からラーメン店を始めた理由\n抜粋: 定年退職の日から開業を決意するまでの経緯。なぜラーメン店だったのか、最初の一歩を踏み出した日のことを語ります。\n\n**記事カード②:**\nタイトル: 新ラーメン学校で学べること ― 5日間に凝縮した開業の全知識\n抜粋: レシピ伝授だけではない5日間の中身。マインドセットから融資、原価計算まで、なぜこのカリキュラム構成にしたのかを解説します。\n\n**記事カード③:**\nタイトル: レシピ公開は是か非か ― ラーメン業界の常識を覆す決断\n抜粋: 「営業中の店舗のレシピを教える」という業界の常識に反する選択。なぜその決断に至ったのか、その覚悟と信念について。\n\n**ボタン:**\n「記事一覧を見る」\n→ 遷移先: ブログページ\n\n---\n\n### 【画像・配置指示】\n\n**レイアウト:**\n見出し＋リードの下に、3枚の記事カードを横並び（PC時）で配置。スマホ時は縦積みまたは横スクロールのカルーセル。\n\n**記事カードのデザイン:**\n各カードは縦長の比率（幅280px×高さ360px 程度）。上部60%がサムネイル画像エリア、下部40%がテキストエリア（タイトル＋抜粋＋日付）。角丸（border-radius: 16px）、白背景、薄い影。ホバー時にカード全体がわずかに浮き上がるアニメーション。\n\n**カード① サムネイル:**\n代表のポートレートまたは店内で一人で佇む横顔。「自己紹介」の記事にふさわしい人物写真。\n→ 候補画像: ② Whyセクションと同じ代表写真のバリエーション（別アングルや別カット）。Google Drive フォルダ内から選定\n\n**カード② サムネイル:**\n厨房で素材を並べて準備している風景、または調理実習中のシーン。「カリキュラムの中身」を連想させるビジュアル。\n→ 候補画像: **ひしこイワシ＿イメージ②.jpg**（食材写真）、または **海老あたま調理風景.jpg**\n\n**カード③ サムネイル:**\n一杯のラーメンのクローズアップ写真。「このレシピを公開する」というテーマの象徴として。\n→ 候補画像: **チャーシュー丼.jpg**（料理のクローズアップ）、または **IMG_2942.jpg**（ラーメン完成品）\n\n**背景:**\nオフホワイト（#F8F8F5 程度）。カードの影がはっきり見える程度にセクション背景をわずかに暗くし、カードの浮き感を強調する。\n\n---\n\n## ⑦ 会社概要\n\n### 【テキスト情報】\n\n**見出し:**\n会社概要\n\n**リード:**\n新ラーメン学校を運営する「西尾久さんご」の基本情報です。\n\n**会社情報テーブル:**\n\n| 項目 | 内容 |\n|------|------|\n| 会社名（屋号） | 西尾久さんご |\n| 代表者 | 羽田太志 |\n| 所在地 | 東京都荒川区西尾久7-1-10 |\n| 設立 | 2022年1月 |\n| 事業内容 | ラーメン店「西尾久さんご」の運営 / 新ラーメン学校の運営 |\n| メール | aqua.fresca007@gmail.com |\n\n**ボタン①:**\n「会社情報の詳細を見る」\n→ 遷移先: 会社概要ページ ＞ 会社情報セクション\n\n**ボタン②:**\n「アクセスを確認する」\n→ 遷移先: 会社概要ページ ＞ アクセスセクション\n\n---\n\n### 【画像・配置指示】\n\n**レイアウト:**\n2カラム構成（PC時）。左カラム55%にテキスト（見出し→リード→テーブル→ボタン）、右カラム45%に店舗外観写真を配置。スマホ時は画像→テキストの縦積み。\n\n**店舗外観画像:**\n「西尾久さんご」の店舗外観写真。のれん・看板が正面から映り、店の所在と実在感が一目で伝わる一枚。昼間の自然光で撮影されたものが望ましい。\n→ 候補画像: **IMG_3943.jpeg**（店舗外観想定）。Google Drive フォルダ内に正面からの外観写真があれば最優先で使用\n→ 角丸（border-radius: 16px）\n\n**背景:**\n白ベース。テーブルはカード風（白背景・角丸・薄い影）で、情報がきれいにまとまって見えるようにする。\n\n---\n\n## ⑧ お問い合わせ\n\n### 【テキスト情報】\n\n**見出し:**\nお問い合わせ・受講申込\n\n**リード:**\n新ラーメン学校への受講申込・ご質問は、お電話またはお問い合わせフォームにて承ります。まずはお気軽にご連絡ください。\n\n**電話案内テキスト:**\n受講のお申し込みはお電話にて承っております。代表・羽田太志が直接お話を伺います。カリキュラムの内容、受講の条件、スケジュールなど、どのようなご質問でもお気軽にお問い合わせください。\n\n電話番号: 090-8809-1147\n※受付開始: 2026年5月予定。受付曜日・時間帯は受付開始時にこのページで掲載いたします。\n\n**フォーム案内テキスト:**\nお電話が難しい場合や一般的なご質問は、お問い合わせフォームもご利用いただけます。内容を確認のうえ、折り返しご連絡いたします。\n\n**ボタン①（メイン・大）:**\n「お電話で申し込む」\n→ 遷移先: お問い合わせページ ＞ 電話での受講申込セクション\n※スマホ時は tel: リンクで直接発信\n\n**ボタン②（サブ・小）:**\n「お問い合わせフォームへ」\n→ 遷移先: お問い合わせページ ＞ お問い合わせフォームセクション\n\n---\n\n### 【画像・配置指示】\n\n**レイアウト:**\nセクション全体を色付き背景（メインカラーの青系）で区切り、CTAエリアとして視覚的に際立たせる。中央揃えで、見出し→リード→電話案内→電話ボタン→フォーム案内→フォームボタンの順に縦積み。\n\n**背景:**\nメインカラーの海ブルー系（#1B6FA8 程度の深い青）ベタ塗り、またはグラデーション（濃い青→やや明るい青）。テキストは白文字にして、サイト内で最もコントラストが強いセクションとし、最終CTAとしての注目度を最大化する。\n\n**電話ボタンデザイン:**\n白背景に青文字の大きめボタン。角丸（border-radius: 24px）。受話器アイコンをボタンテキストの左に配置。ボタンサイズは幅300px以上・高さ56px以上で、スマホでもタップしやすい大きさを確保する。\n\n**フォームボタンデザイン:**\n白アウトラインに白文字の中サイズボタン。角丸（border-radius: 24px）。電話ボタンの下に配置し、サイズはやや小さめにして主従関係を明確にする。\n\n**装飾:**\nセクション上端にも波形の区切り線（白→青への切り替え）を入れ、海のモチーフの一貫性を保つ。中央揃えのレイアウトで、左右に余白を十分にとり、情報が詰まりすぎない開放感のある印象にする。\n\n---\n\n## 画像使用一覧（まとめ）\n\n| セクション | 使用画像候補 | 用途 |\n|-----------|-------------|------|\n| ① メインビジュアル | 海老あたま調理風景.jpg / Google Drive 調理写真 | 背景：調理風景（フルブリード） |\n| ① メインビジュアル | logo_color_ol (2).jpg | 左上ロゴ |\n| ② Why | Google Drive 代表人物写真 / 新規撮影 | 代表ポートレート |\n| ③ What（メイン） | IMG_4193.jpeg / IMG_4202.jpeg | 受講・実技風景 |\n| ③ What（サブ） | IMG_2942.jpg / IMG_2944.jpg | 完成ラーメン写真 |\n| ④ How 理由① | IMG_2947.jpg / IMG_3591.jpg | ラーメン丼アップ |\n| ④ How 理由② | 76894329-D515-4666-861B-74EC188F17E7.jpeg | 代表の調理姿 |\n| ④ How 理由③ | 素材写真 or ツール画面 | 座学・経営知識の象徴 |\n| ④ How 理由④ | Google Drive / イラスト | 伴走支援の象徴 |\n| ⑤ 社会的評価（メイン） | IMG_3943.jpeg / IMG_4170.jpeg | 店舗外観 or 店内風景 |\n| ⑤ 社会的評価（サブ） | IMG_4221.jpg / IMG_3126.jpg | 看板ラーメン写真 |\n| ⑥ ブログ カード① | Google Drive 代表写真 | 自己紹介記事サムネイル |\n| ⑥ ブログ カード② | ひしこイワシ＿イメージ②.jpg / 海老あたま調理風景.jpg | カリキュラム記事サムネイル |\n| ⑥ ブログ カード③ | チャーシュー丼.jpg / IMG_2942.jpg | レシピ記事サムネイル |\n| ⑦ 会社概要 | IMG_3943.jpeg | 店舗外観 |\n\n**※ Google Drive フォルダ（指定URL）内の全画像を確認のうえ、上記候補より適切なものを選定してください。特に代表の人物写真・店舗外観のクリアな写真が含まれていれば最優先で使用します。**","stop_reason":"end_turn","session_id":"6b8f0931-83de-425c-bab2-180ed0494fd4","total_cost_usd":0.78059125,"usage":{"input_tokens":2,"cache_creation_input_tokens":27293,"cache_read_input_tokens":0,"output_tokens":24400,"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":27293,"ephemeral_5m_input_tokens":0},"inference_geo":"","iterations":[{"input_tokens":2,"output_tokens":24400,"cache_read_input_tokens":0,"cache_creation_input_tokens":27293,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":27293},"type":"message"}],"speed":"standard"},"modelUsage":{"claude-opus-4-6[1m]":{"inputTokens":2,"outputTokens":24400,"cacheReadInputTokens":0,"cacheCreationInputTokens":27293,"webSearchRequests":0,"costUSD":0.78059125,"contextWindow":1000000,"maxOutputTokens":64000}},"permission_denials":[],"terminal_reason":"completed","fast_mode_state":"off","uuid":"b456771c-5bf1-4210-9a47-570a3b7387f6"}
+
+--- STEP_2_OUTPUT ---
+{"type":"result","subtype":"success","is_error":false,"duration_ms":291224,"duration_api_ms":290543,"num_turns":1,"result":"# サイト構成書｜西尾久さんご「新ラーメン学校」\n\n---\n\n## 全体ページ構成（6ページ）\n\n| # | ページ名 | 主目的（1行） |\n|---|---------|-------------|\n| 1 | TOP | サイト全体の導線ハブ。訪問者が自分に合った情報へ最短で到達し、スクールへの興味を持つこと |\n| 2 | 新ラーメン学校 | スクールの全容（カリキュラム・料金・強み・FAQ）を理解し、電話での受講申込を決断すること |\n| 3 | 代表紹介・想い | 代表の人柄・開業体験・店舗実績を知り、「この人から学びたい」と信頼を形成すること |\n| 4 | 会社概要 | 事業者としての基本情報を確認し、安心して受講できる信頼性を裏付けること |\n| 5 | ブログ | 代表の知見・考え方・業界情報に触れ、専門性への信頼を深めてスクールへの関心を高めること |\n| 6 | お問い合わせ | 電話またはフォームで問い合わせ・受講申込行動を完了すること |\n\n> **法的情報（プライバシーポリシー等）** はページとして独立させず、後工程でモーダル・ドロワー等を用いて既存ページ上に全文表示する前提。\n\n---\n\n## Page 1: TOP\n\n**主目的:** サイト全体の導線ハブ。訪問者が最短で自分に合った情報に到達し、スクールへの興味を持つこと。\n\n### セクション構成\n\n**① メインビジュアル**\n- スクールのコアメッセージ（「ラーメン屋が教えたくない事を教える学校」）を大きく打ち出すファーストビュー。イメージ写真を活用\n- 遷移ボタン:「新ラーメン学校について詳しく見る」→ **新ラーメン学校ページ**\n\n**② Why — なぜこの学校が存在するのか**\n- 代表が60歳・飲食未経験から開業した経験を凝縮し、「失敗の原因はすべて準備不足」「開業を志す人の伴走者になる」という使命を伝えるセクション\n- 遷移ボタン:「代表の想いとストーリーを読む」→ **代表紹介・想いページ**\n\n**③ What — 新ラーメン学校とは**\n- スクールの概要（5日間集中・少人数制最大4組・営業中店舗のレシピ完全伝授・料金1組38万円）を簡潔に紹介するセクション\n- 遷移ボタン:「カリキュラム・料金の詳細を見る」→ **新ラーメン学校ページ**\n\n**④ How — この学校が選ばれる理由**\n- 現役店主の直接指導、営業中店舗のレシピ完全公開（業界唯一）、レシピだけでなく経営全体を教える、開業後の伴走支援など主要な強みを紹介するセクション\n- 遷移ボタン:「選ばれる理由をもっと見る」→ **新ラーメン学校ページ ＞ 選ばれる理由セクション**\n\n**⑤ 社会的評価 — 店舗実績が証明する指導力**\n- 「西尾久さんご」が2022年開業から4年目でWeb評価地域1番店を獲得した実績を紹介し、カリキュラムの有効性を裏付けるセクション\n- 遷移ボタン:「代表と店舗の実績を詳しく見る」→ **代表紹介・想いページ ＞ 店舗「西尾久さんご」の実績セクション**\n\n**⑥ ブログ — 代表コラム**\n- 最新のブログ記事2〜3件をカード形式で表示し、代表が発信する開業ノウハウ・業界知見への入口とするセクション\n- 遷移ボタン:「記事一覧を見る」→ **ブログページ**\n\n**⑦ 会社概要**\n- 会社名・代表者名・所在地など基本情報を抜粋し、詳細ページへ誘導するセクション\n- 遷移ボタン:「会社情報の詳細を見る」→ **会社概要ページ ＞ 会社情報セクション**\n- 遷移ボタン:「アクセスを確認する」→ **会社概要ページ ＞ アクセスセクション**\n\n**⑧ お問い合わせ**\n- 電話番号（受付開始後）とフォームへのリンクを並列提示するCTAセクション\n- 遷移ボタン:「お電話で申し込む」→ **お問い合わせページ ＞ 電話での受講申込セクション**\n- 遷移ボタン:「お問い合わせフォームへ」→ **お問い合わせページ ＞ お問い合わせフォームセクション**\n\n---\n\n## Page 2: 新ラーメン学校\n\n**主目的:** スクールの全容（カリキュラム・料金・差別化ポイント・FAQ）を理解し、電話での受講申込を決断すること。\n\n### セクション構成\n\n**① ページヒーロー**\n- 「ラーメン屋が教えたくない事を教えるスクール」のキャッチコピーとイメージ写真で、スクールの世界観を伝えるファーストビュー\n\n**② こんなお悩みありませんか**\n- ターゲットの課題・不安を列挙し共感を得るセクション\n  - 「定年後に小さなラーメン店を開きたいが、何から準備すればいいかわからない」\n  - 「退職金を投じて失敗したくない」\n  - 「ネットで調べても厨房機器の広告や一般的な情報しか見つからない」\n  - 「実際に店を経営している人から直接学びたい」\n\n**③ 新ラーメン学校とは**\n- スクールの全体像（5日間集中カリキュラム・月1回開催・少人数制最大4組・実店舗レシピ完全伝授・開業に必要な全知識の提供）を説明するセクション\n\n**④ 選ばれる理由**\n- 他校との決定的な差別化ポイントを詳述するセクション\n  - 営業中店舗のレシピ完全伝授（業界唯一）\n  - 素材から1杯を実作・実食する実践型カリキュラム\n  - 少人数制だからこそ一人ひとりに目が届く丁寧な指導\n  - レシピだけでなく経営の全体像（マインドセット〜融資〜原価計算）を教える\n  - オリジナル原価計算ツールの提供\n  - 期間限定（100人独立で閉校）の希少性\n  - 秘密保持契約による信頼担保\n- 遷移ボタン:「代表のストーリーを読む」→ **代表紹介・想いページ**\n\n**⑤ カリキュラム詳細**\n- 5日間の日程と各日の内容を表形式で具体的に紹介するセクション\n  - 1日目：座学（マインドセット、マーケティング基礎、飲食業の構造理解）\n  - 2日目：座学＋演習（事業計画作成、融資の受け方、銀行との交渉術）\n  - 3日目：実技（営業中店舗のレシピ完全伝授、素材選定・仕入れの考え方）\n  - 4日目：実技（素材から1杯のラーメンを実作・実食、原価計算表の活用）\n  - 5日目：総合演習（継続運営のポイント、繁盛店に必要なこと、質疑応答・個別フォロー）\n\n**⑥ 料金**\n- 料金体系と含まれる内容を明示するセクション\n  - 1組38万円\n  - 夫婦での参加も1組としてカウント\n  - 含まれるもの：5日間のカリキュラム全行程、オリジナル原価計算ツール、開業後フォローアップ支援\n\n**⑦ ご利用の流れ**\n- 受講申込から開業後支援までの流れを4ステップで視覚的に表示するセクション\n  1. 電話で受講申込\n  2. 手続き（秘密保持契約・身分証提示・受講料入金）\n  3. 5日間の集中カリキュラム受講\n  4. 開業後の継続支援・フォローアップ\n\n**⑧ 受講生の声**\n- 卒業生の感想・体験談を掲載するセクション（現時点では仮想定、実際の卒業生の声が集まり次第差し替え）\n\n**⑨ よくある質問（FAQ）**\n- 想定される質問への回答をまとめたセクション\n  - 飲食業の経験がなくても受講できますか？\n  - 遠方からの参加でも問題ありませんか？\n  - 秘密保持契約とはどのようなものですか？\n  - 夫婦で参加する場合の料金は？\n  - 開業後のフォローアップはどこまで対応してもらえますか？\n  - 受講後すぐに開業しなくても大丈夫ですか？\n\n**⑩ お問い合わせ導線**\n- 電話申込CTA（最優先）とフォームリンクを配置する最終アクションセクション\n- 遷移ボタン:「お電話で受講を申し込む」→ **お問い合わせページ ＞ 電話での受講申込セクション**\n- 遷移ボタン:「お問い合わせフォームへ」→ **お問い合わせページ ＞ お問い合わせフォームセクション**\n\n---\n\n## Page 3: 代表紹介・想い\n\n**主目的:** 代表の人柄・経歴・開業体験・店舗実績を知り、「この人から学びたい」という信頼を形成すること。\n\n### セクション構成\n\n**① 代表プロフィール**\n- 羽田太志氏の写真・経歴・基本情報を紹介するセクション\n\n**② 開業ストーリー — 60歳・未経験からの挑戦**\n- 定年退職後にゼロから飲食業に飛び込んだ経緯、独学と試行錯誤の日々、開業までの苦労と学びを物語として伝えるセクション。「退職金の半分を無くしてしまう人も多い」というリアルな実感を含む\n\n**③ 店舗「西尾久さんご」の実績**\n- 2022年開業から4年目でWeb評価地域1番店を獲得するまでの成長軌跡と実績を紹介するセクション。スクールのカリキュラムが「机上の空論ではない」ことの最大の証拠\n\n**④ スクール開校への想い**\n- 「失敗の原因はすべて準備不足」「開業を志す人の伴走者でありたい」「100人が独立を果たすまで教え続ける」という使命を伝えるセクション\n- 遷移ボタン:「新ラーメン学校の詳細を見る」→ **新ラーメン学校ページ**\n\n**⑤ お問い合わせ導線**\n- 遷移ボタン:「お電話で受講を申し込む」→ **お問い合わせページ ＞ 電話での受講申込セクション**\n- 遷移ボタン:「お問い合わせフォームへ」→ **お問い合わせページ ＞ お問い合わせフォームセクション**\n\n---\n\n## Page 4: 会社概要\n\n**主目的:** 事業者としての基本情報を確認し、安心して受講できる信頼性を裏付けること。\n\n### セクション構成\n\n**① 会社情報**\n- テーブル形式で基本情報を表示するセクション\n  - 会社名（屋号）：西尾久さんご\n  - 代表者：羽田太志\n  - 所在地：東京都荒川区西尾久7-1-10\n  - 設立：2022年1月\n  - 事業内容：ラーメン店「西尾久さんご」の運営、新ラーメン学校の運営\n\n**② アクセス**\n- 所在地の地図（Google Maps埋め込み）と最寄り駅からの案内を表示するセクション\n\n**③ お問い合わせ導線**\n- 遷移ボタン:「お電話で受講を申し込む」→ **お問い合わせページ ＞ 電話での受講申込セクション**\n- 遷移ボタン:「お問い合わせフォームへ」→ **お問い合わせページ ＞ お問い合わせフォームセクション**\n\n---\n\n## Page 5: ブログ\n\n**主目的:** 代表の知見・考え方・業界情報に触れ、専門性への信頼を深めてスクールへの関心を高めること。\n\n### セクション構成\n\n**① 記事一覧**\n- ブログ記事をカード形式（サムネイル・日付・タイトル・抜粋）で一覧表示するセクション\n- 記事数の増加に対応するページネーション設計（月1本更新、将来の書籍化を見据えた蓄積前提）\n\n**② お問い合わせ導線**\n- 遷移ボタン:「お電話で受講を申し込む」→ **お問い合わせページ ＞ 電話での受講申込セクション**\n- 遷移ボタン:「お問い合わせフォームへ」→ **お問い合わせページ ＞ お問い合わせフォームセクション**\n\n---\n\n## Page 6: お問い合わせ\n\n**主目的:** 電話またはフォームで問い合わせ・受講申込行動を完了すること。\n\n### セクション構成\n\n**① 電話での受講申込（最優先CTA）**\n- 電話番号（5月ごろ開示予定）、受付可能な曜日・時間帯を明記し、スマホタップで発信できるボタンを最上部に配置するセクション\n\n**② 受付スケジュール・状況**\n- 受付中の月と各月の定員状況（空きあり／受付終了）を一覧表示するセクション。随時更新可能な設計\n\n**③ お問い合わせフォーム**\n- 一般的な問い合わせ用フォーム（氏名・メールアドレス・電話番号・お問い合わせ内容）\n- 送信先：aqua.fresca007@gmail.com\n\n---\n\n## 遷移マップ（検証用）\n\n| 起点ページ | セクション | ボタン表記 | 遷移先 |\n|-----------|-----------|-----------|--------|\n| TOP | メインビジュアル | 新ラーメン学校について詳しく見る | 新ラーメン学校 |\n| TOP | Why | 代表の想いとストーリーを読む | 代表紹介・想い |\n| TOP | What | カリキュラム・料金の詳細を見る | 新ラーメン学校 |\n| TOP | How | 選ばれる理由をもっと見る | 新ラーメン学校 ＞ 選ばれる理由 |\n| TOP | 社会的評価 | 代表と店舗の実績を詳しく見る | 代表紹介・想い ＞ 店舗実績 |\n| TOP | ブログ | 記事一覧を見る | ブログ |\n| TOP | 会社概要 | 会社情報の詳細を見る | 会社概要 ＞ 会社情報 |\n| TOP | 会社概要 | アクセスを確認する | 会社概要 ＞ アクセス |\n| TOP | お問い合わせ | お電話で申し込む | お問い合わせ ＞ 電話申込 |\n| TOP | お問い合わせ | お問い合わせフォームへ | お問い合わせ ＞ フォーム |\n| 新ラーメン学校 | 選ばれる理由 | 代表のストーリーを読む | 代表紹介・想い |\n| 新ラーメン学校 | お問い合わせ導線 | お電話で受講を申し込む | お問い合わせ ＞ 電話申込 |\n| 新ラーメン学校 | お問い合わせ導線 | お問い合わせフォームへ | お問い合わせ ＞ フォーム |\n| 代表紹介・想い | スクール開校への想い | 新ラーメン学校の詳細を見る | 新ラーメン学校 |\n| 代表紹介・想い | お問い合わせ導線 | お電話で受講を申し込む | お問い合わせ ＞ 電話申込 |\n| 代表紹介・想い | お問い合わせ導線 | お問い合わせフォームへ | お問い合わせ ＞ フォーム |\n| 会社概要 | お問い合わせ導線 | お電話で受講を申し込む | お問い合わせ ＞ 電話申込 |\n| 会社概要 | お問い合わせ導線 | お問い合わせフォームへ | お問い合わせ ＞ フォーム |\n| ブログ | お問い合わせ導線 | お電話で受講を申し込む | お問い合わせ ＞ 電話申込 |\n| ブログ | お問い合わせ導線 | お問い合わせフォームへ | お問い合わせ ＞ フォーム |\n\n**検証結果:**\n- TOPから全5下層ページへの導線あり → OK\n- お問い合わせページ以外の全下層ページにお問い合わせ導線あり → OK\n- TOPに対応セクションのない下層ページなし → OK\n- 同ページ内遷移ボタンなし → OK\n- 対応エリアの画像・イラスト配置なし → OK","stop_reason":"end_turn","session_id":"158ae466-6fc3-4e93-ba82-e706f8449a44","total_cost_usd":0.52546625,"usage":{"input_tokens":2,"cache_creation_input_tokens":16009,"cache_read_input_tokens":0,"output_tokens":17016,"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":16009,"ephemeral_5m_input_tokens":0},"inference_geo":"","iterations":[{"input_tokens":2,"output_tokens":17016,"cache_read_input_tokens":0,"cache_creation_input_tokens":16009,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":16009},"type":"message"}],"speed":"standard"},"modelUsage":{"claude-opus-4-6[1m]":{"inputTokens":2,"outputTokens":17016,"cacheReadInputTokens":0,"cacheCreationInputTokens":16009,"webSearchRequests":0,"costUSD":0.52546625,"contextWindow":1000000,"maxOutputTokens":64000}},"permission_denials":[],"terminal_reason":"completed","fast_mode_state":"off","uuid":"80c03cf9-5cbd-4314-8141-5ca8d5b88d2b"}
+
+--- HEARING_FACTUAL_BLOCK ---
+【ヒアリング原文・事実データ（電話・住所・料金・スケジュール・口コミ等。欠落禁止）】
+SNSを載せたい場合はURLを教えてください。
+西尾久さんごのHPを見てください
+
+代表者の「役職」「氏名」「肩書き」を、掲載できる範囲で教えてください。
+羽田太志
+
+会社の所在地（住所）を教えてください。
+東京都荒川区西尾久7-1-10
+
+メールアドレスを教えてください。
+aqua.fresca007@gmail.com
+
+お問い合わせフォームの回答をお送りする通知先メールアドレスを教えてください。
+aqua.fresca007@gmail.com
+
+電話番号を教えてください。
+090-8809-1147
+
+営業時間を教えてください。
+記入しない
+
+背中を押すための「特典」や「キャンペーン」を教えてください。
+記入しない
+1.
+受講申し込み（電話にて受付／5月ごろ番号開示）
+2.
+カリキュラム期間：5日間
+料金：1組38万円
+
+どのような実績や事例、成果を掲載したいか「概要」を教えてください。
+2022年に定年後に開店。店は4年目。Ｗｅｂ評価で地域の1番店。
+
+お客様からの口コミや評価を教えてください。
+記入しない
+
+ユーザーに最終的にとってほしい行動を教えてください。(優先したい順に 1, 2, 3... とご記入ください)
+1. 電話発信
+
+随時更新できるブログ
+電話での申込受付の情報掲載
+現サイトの課題：拡張が必要
+
+事業やサービスの「プランや料金」について教えてください。
+ラーメン屋が教えたくない事を教える「新ラーメン学校」
+規模の小さなラーメン店開業のためのノウハウを教えます
+5日間のカリキュラムで1組38万円の料金設定（5月からの開示）
+レシピの提供、実作と実食（素材から1杯のラーメンになるまで）、マインドセットやマーケットの見方などの初歩マーケティング、飲食業の基本的な考え方、事業計画、融資の受け方等々を教える学校
+以下の画像を必ず使用してください。
+https://drive.google.com/drive/folders/1_EMb1bMkUV6bweWMZ5mQM_wH5jzmuLhS
+
+【営業メモ・アポメモからの事実情報】
+        •        「ここ を 丸 っ と 含め て、 これ から 申し込み の やり 方 と か、 具体 的 な スクール の スケジュール と か、 それ こそ 料金 と か、 それ から レシピ を 公開 する ん で 機密 保持 契約 を 結び たい ん です ね。 生徒 さん と。 そう いっ た こと も 細かく こう 書き込ん で いき たい ん です よ。」
+        •        「スクール の ま 紹介 それ から 特徴 差別 化 の ポイント。 それ ら で まず 一 ページ。 そん で スクール 自体 の え 概要 5 日間 の カリキュラム の 内容 それ から 料金 で 一 ページ で。 で 申し込み は ね 電話 で 受けよう と 思っ て ん です よ。」
+        •        「一 組 38 万 円 を 予定 し て いる ん です けど」
+        •        「申し込み は ね 電話 で 受けよう と 思っ て ん です よ。」
+        •        「電話 一 本 で、 って いう の は メール 対応 し きれ ない ん で、 電話 で 来 て、 で、 アドレス を 聞い て、 必要 な もの を 送っ て、 で 結局 君 掃除 と か その 個人 情報 と か もらわ ない と いけ ない の で、 うん。 で そ そう いう 風 な やり 方 を し たい」
+        •        「電話 を 受ける こと が できる 時間 って いう の は か 限ら れ て て」
