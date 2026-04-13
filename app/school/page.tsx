@@ -306,6 +306,7 @@ export default function SchoolPage() {
 
       {/* ─── 選ばれる理由 ─── */}
       <section
+        id="reasons"
         className="bg-primary-50"
         style={{ padding: "var(--space-section) 0" }}
       >

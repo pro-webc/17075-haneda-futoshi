@@ -17,7 +17,7 @@ import ContactCtaSection from "@/components/ContactCtaSection";
 
 const companyRows = [
   { label: "屋号（会社名）", value: "西尾久さんご" },
-  { label: "代表者", value: "羽田太志（はた たいし）" },
+  { label: "代表者", value: "羽田太志（はねだ ふとし）" },
   { label: "設立年月", value: "2022年1月" },
   {
     label: "所在地",
@@ -243,7 +243,7 @@ export default function CompanyPage() {
               <h3 className="mt-1 text-2xl font-bold text-neutral-900">
                 <span className="whitespace-nowrap">羽田太志</span>
                 <span className="ml-2 text-base font-normal text-neutral-500">
-                  はた たいし
+                  はねだ ふとし
                 </span>
               </h3>
               <p className="mt-1 text-base text-neutral-500">

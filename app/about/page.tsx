@@ -132,7 +132,7 @@ export default function AboutPage() {
               <h3 className="mt-1 text-2xl font-bold text-neutral-900">
                 <span className="whitespace-nowrap">羽田太志</span>
                 <span className="ml-2 text-base font-normal text-neutral-500">
-                  はた たいし
+                  はねだ ふとし
                 </span>
               </h3>
               <p className="mt-1 text-base text-neutral-500">
@@ -384,6 +384,7 @@ export default function AboutPage() {
 
       {/* ─── 5. 店舗「西尾久さんご」の実績 ─── */}
       <section
+        id="achievements"
         className="bg-white"
         style={{ padding: "var(--space-section) 0" }}
       >

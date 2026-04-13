@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import ImagePlaceholder from "./ImagePlaceholder";
 import ScrollReveal from "./ScrollReveal";
 
-const companyData = [
+const companyData: { label: string; value: string; href?: string }[] = [
   { label: "会社名（屋号）", value: "西尾久さんご" },
   { label: "代表者", value: "羽田太志" },
   { label: "所在地", value: "東京都荒川区西尾久7-1-10" },
@@ -12,7 +12,8 @@ const companyData = [
     label: "事業内容",
     value: "ラーメン店「西尾久さんご」の運営 / 新ラーメン学校の運営",
   },
-  { label: "メール", value: "aqua.fresca007@gmail.com" },
+  { label: "電話番号", value: "090-8809-1147", href: "tel:09088091147" },
+  { label: "メール", value: "aqua.fresca007@gmail.com", href: "mailto:aqua.fresca007@gmail.com" },
 ];
 
 export default function CompanyOverviewSection() {
@@ -43,7 +44,19 @@ export default function CompanyOverviewSection() {
                     <dt className="text-sm font-medium text-neutral-500">
                       {item.label}
                     </dt>
-                    <dd className="text-base text-neutral-900">{item.value}</dd>
+                    <dd className="text-base text-neutral-900">
+                      {item.href ? (
+                        <a
+                          href={item.href}
+                          className="text-primary-600 underline decoration-primary-200 transition-colors hover:text-primary-800 hover:decoration-primary-400"
+                          style={{ transitionDuration: "var(--duration-fast)" }}
+                        >
+                          {item.value}
+                        </a>
+                      ) : (
+                        item.value
+                      )}
+                    </dd>
                   </div>
                 ))}
               </dl>
