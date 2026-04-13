@@ -9,52 +9,35 @@ export default function WhySection() {
       className="bg-neutral-50"
       style={{ padding: "var(--space-section) 0" }}
     >
-      <div className="mx-auto grid max-w-[var(--container-content)] items-center gap-12 px-6 lg:grid-cols-[1.2fr_0.8fr]">
+      <div className="mx-auto grid max-w-[var(--container-content)] items-start gap-12 px-6 lg:grid-cols-[1.2fr_0.8fr]">
         <ScrollReveal>
-          <p className="mb-4 text-sm font-semibold tracking-wider text-primary-600">
-            代表の想い
-          </p>
           <h2 className="text-2xl font-bold leading-tight tracking-tight text-neutral-900">
-            失敗の原因は、
-            <br />
-            すべて
-            <span className="whitespace-nowrap">準備不足</span>
-            だった
+            なぜこの学校が存在するのか
           </h2>
+          <p className="mt-4 text-lg leading-relaxed text-primary-700">
+            飲食業の経験ゼロ、<span className="whitespace-nowrap">60歳</span>からの挑戦。<span className="whitespace-nowrap">地域No.1</span>のラーメン店をつくり上げた代表が、同じ志を持つあなたに伝えたいことがあります。
+          </p>
           <div className="mt-6 space-y-4 text-base leading-relaxed text-neutral-700">
             <p>
-              私は
-              <span className="whitespace-nowrap">60歳</span>
-              で、飲食業の経験ゼロからラーメン店を開業しました。
-              定年退職後の第二の人生を賭けた挑戦でしたが、事前に徹底的に準備をしたことで、
-              <span className="whitespace-nowrap">4年目</span>
-              にはWeb評価
-              <span className="whitespace-nowrap">地域1番店</span>
-              にまでなりました。
+              <span className="whitespace-nowrap">2022年1月</span>、代表の羽田太志は<span className="whitespace-nowrap">60歳</span>の定年退職を機に、飲食業の経験がまったくない状態からラーメン店「西尾久さんご」を開業しました。開業までの道のりは試行錯誤の連続で、何をどの順番で準備すべきかを教えてくれる人はどこにもいませんでした。インターネットで「ラーメン 開業」と検索しても、見つかるのは厨房機器メーカーの広告や、一般的な基礎知識を扱うスクールばかり。実際に店を経営し、毎日お客様に一杯を提供している現役の店主が、自身のレシピや経営判断のすべてを包み隠さず教える場は、どこにも存在しませんでした。
             </p>
             <p>
-              しかし、飲食業の開業は甘くありません。ラーメンは気軽な食べ物だからこそ、
-              開業を目指す方は多いですが、その多くが失敗してしまいます。
-              退職金を失い、残りの人生設計が大きく狂ってしまう方もいます。
-            </p>
-            <p>
-              失敗の原因は、すべて準備不足。私自身の経験から得た全てを伝え、
-              あなたが目的地に到達するまでの伴走者になりたい。
-              それが、新ラーメン学校を始めた理由です。
+              「退職金の半分を失ってしまう人も少なくない。失敗の原因は、すべて準備不足にある」。<span className="whitespace-nowrap">4年間</span>の現場経験から身をもって得たこの確信こそが、新ラーメン学校を開校する原動力です。ラーメンは日本人にとって最も身近な食べ物のひとつだからこそ開業を目指す人は後を絶ちませんが、十分な準備がないまま一歩を踏み出し、志半ばで店を閉じるケースが非常に多いのが現実です。羽田は、自身が積み上げた全経験と全ノウハウを惜しみなく伝え、開業を志す一人ひとりの「伴走者」であり続けることを決意しました。生徒が目的地に到達するまで支え続ける。それが新ラーメン学校の揺るがない使命です。
             </p>
           </div>
           <Link
             href="/about"
-            className="mt-8 inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700"
+            className="mt-8 inline-flex items-center gap-2 rounded-xl bg-primary-50 px-6 py-3 text-sm font-semibold text-primary-700 transition-all hover:bg-primary-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2 active:scale-[0.98]"
+            style={{ transitionDuration: "var(--duration-fast)" }}
           >
-            代表紹介・想いを読む
+            代表の想いとストーリーを読む
             <ArrowRight className="h-4 w-4" />
           </Link>
         </ScrollReveal>
 
-        <ScrollReveal delay={100} className="hidden lg:block">
+        <ScrollReveal delay={100}>
           <ImagePlaceholder
-            alt="代表 羽田太志 - 調理風景"
+            alt="代表ポートレート"
             className="aspect-[4/5] w-full rounded-2xl object-cover"
             width={600}
             height={750}

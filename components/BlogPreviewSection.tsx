@@ -5,52 +5,52 @@ import ScrollReveal from "./ScrollReveal";
 
 const articles = [
   {
-    title: "開業前に知っておきたい原価計算の基本",
-    date: "2025.04.10",
+    title: "自己紹介 ― 60歳で飲食未経験からラーメン店を始めた理由",
     excerpt:
-      "ラーメン1杯あたりの原価をどう考えるか。利益を出し続けるための計算方法を解説します。",
-    imageAlt: "原価計算の基本",
+      "定年退職の日から開業を決意するまでの経緯。なぜラーメン店だったのか、最初の一歩を踏み出した日のことを語ります。",
+    imageAlt: "代表写真",
   },
   {
-    title: "素材選びで味の8割が決まる理由",
-    date: "2025.04.03",
+    title: "新ラーメン学校で学べること ― 5日間に凝縮した開業の全知識",
     excerpt:
-      "良い素材を見極める目を養うことが、おいしいラーメンを作る第一歩です。",
-    imageAlt: "素材選びの重要性",
+      "レシピ伝授だけではない5日間の中身。マインドセットから融資、原価計算まで、なぜこのカリキュラム構成にしたのかを解説します。",
+    imageAlt: "食材・調理風景",
   },
   {
-    title: "融資を勝ち取る事業計画書の書き方",
-    date: "2025.03.25",
+    title: "レシピ公開は是か非か ― ラーメン業界の常識を覆す決断",
     excerpt:
-      "金融機関が見るポイントを押さえた、説得力のある事業計画書の作成方法。",
-    imageAlt: "事業計画書の作成",
+      "「営業中の店舗のレシピを教える」という業界の常識に反する選択。なぜその決断に至ったのか、その覚悟と信念について。",
+    imageAlt: "ラーメン",
   },
 ];
 
 export default function BlogPreviewSection() {
   return (
     <section
-      className="bg-neutral-50"
+      className="bg-neutral-100"
       style={{ padding: "var(--space-section) 0" }}
     >
       <div className="mx-auto max-w-[var(--container-wide)] px-6">
         <ScrollReveal>
           <h2 className="text-2xl font-bold tracking-tight text-neutral-900">
-            代表のコラム
+            代表コラム
           </h2>
+          <p className="mt-4 max-w-[40rem] text-base leading-relaxed text-neutral-600">
+            代表・羽田太志が、ラーメン業界の裏側、開業のリアル、経営の考え方を率直に発信しています。スクールでは伝えきれない知見や日々の気づきをお届けします。
+          </p>
         </ScrollReveal>
 
         <div
           className="mt-10 grid gap-[var(--space-gutter)]"
           style={{
-            gridTemplateColumns: "repeat(auto-fit, minmax(20rem, 1fr))",
+            gridTemplateColumns: "repeat(auto-fit, minmax(18rem, 1fr))",
           }}
         >
           {articles.map((article, i) => (
             <ScrollReveal key={article.title} delay={i * 80}>
               <Link
                 href="/blog"
-                className="group block overflow-hidden rounded-2xl bg-white shadow-sm transition-all hover:-translate-y-1 hover:shadow-md"
+                className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-sm transition-all hover:-translate-y-1 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2"
                 style={{ transitionDuration: "var(--duration-base)" }}
               >
                 <ImagePlaceholder
@@ -59,14 +59,11 @@ export default function BlogPreviewSection() {
                   width={600}
                   height={375}
                 />
-                <div className="p-6">
-                  <time className="text-xs text-neutral-500">
-                    {article.date}
-                  </time>
-                  <h3 className="mt-2 text-lg font-semibold text-neutral-900 transition-colors group-hover:text-primary-600">
+                <div className="flex flex-1 flex-col p-6">
+                  <h3 className="text-lg font-semibold leading-snug text-neutral-900 transition-colors group-hover:text-primary-600">
                     {article.title}
                   </h3>
-                  <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-neutral-600">
+                  <p className="mt-3 flex-1 text-sm leading-relaxed text-neutral-600">
                     {article.excerpt}
                   </p>
                 </div>
@@ -78,9 +75,9 @@ export default function BlogPreviewSection() {
         <ScrollReveal className="mt-10 text-center">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-primary-700 transition-colors hover:text-primary-800"
           >
-            すべての記事を見る
+            記事一覧を見る
             <ArrowRight className="h-4 w-4" />
           </Link>
         </ScrollReveal>
