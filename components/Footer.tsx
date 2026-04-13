@@ -6,7 +6,7 @@ const footerNav = [
   { label: "新ラーメン学校", href: "/school" },
   { label: "代表紹介", href: "/about" },
   { label: "会社概要", href: "/company" },
-  { label: "ブログ", href: "/blog" },
+  { label: "代表コラム", href: "/blog" },
   { label: "お問い合わせ", href: "/contact" },
 ];
 
